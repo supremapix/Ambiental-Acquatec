@@ -3,6 +3,7 @@ import './styles.css'
 import { ViteReactSSG } from 'vite-react-ssg'
 import Header from './components/Header'
 import Footer from './components/Footer'
+import EngeumCoverage from './components/EngeumCoverage'
 import FloatingButtons from './components/FloatingButtons'
 import WeatherAlert from './components/WeatherAlert'
 import {ARTICLES} from './knowledge-data.js'
@@ -81,7 +82,7 @@ const roofCases: Record<string, { title: string; text: string; guide: string; la
   }
 }
 
-const Layout = ({ children, localKey }: { children: React.ReactNode; localKey?: string }) => {
+const Layout = ({ children, localKey, showEngeum = false }: { children: React.ReactNode; localKey?: string; showEngeum?: boolean }) => {
   const roofCase = localKey ? roofCases[localKey] : undefined;
   return (
   <div className="font-sans antialiased text-gray-800 bg-white min-h-screen flex flex-col">
@@ -107,6 +108,7 @@ const Layout = ({ children, localKey }: { children: React.ReactNode; localKey?: 
           <p><a href={'/guias/' + roofCase.guide}>{roofCase.label}</a></p>
         </div>
       </section>}
+      {showEngeum && <EngeumCoverage />}
     </main>
     <Footer />
     <FloatingButtons />
@@ -125,7 +127,7 @@ const routes = [
   { path: '/termos', element: <Layout><InfoPage kind="termos" /></Layout> },
   {
     path: '/',
-    element: <Layout><HomePage /></Layout>,
+    element: <Layout showEngeum><HomePage /></Layout>,
   },
   ...CITIES.map(city => ({
     path: `/cidades/${city.slug}`,
