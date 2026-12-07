@@ -304,7 +304,53 @@ A limpeza resolve a mancha na parede?
 A limpeza resolve a obstrução, mas a mancha indica que a água passou por onde não devia. O ponto de entrada precisa de diagnóstico: anote quando a mancha aparece e se há relação com chuva e vento.
 O que informar ao pedir o orçamento da limpeza?
 Indique onde ocorre o transbordamento, informe se o problema aparece em toda chuva ou apenas nas mais intensas, e relate reformas que alteraram a área da cobertura.
-Fontes: https://suporte.altoqi.com.br/hc/pt-br/articles/360040820014, https://www.building.govt.nz/projects-and-consents/sign-off-and-maintenance/protecting-your-investment, https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadoras/normas-regulamentadoras-vigentes/norma-regulamentadora-no-35-nr-35
+Fontes: https://suporte.altoqi.com.br/hc/pt-br/articles/360040820014, https://www.building.govt.nz/projects-and-consents/sign-off-and-maintenance/protecting-your-investment
+### Rufos e pingadeiras: a proteção dos encontros do telhado em Curitiba
+Rufos protegem os encontros da cobertura com paredes e outros elementos, e pingadeiras orientam a água junto às bordas. Entenda os sinais de infiltração, o que a avaliação verifica e o que pedir na proposta.
+O que são rufos e pingadeiras
+Rufos e acabamentos fazem a transição entre a cobertura e paredes, platibandas ou outros elementos, e a solução deve ser definida para cada encontro, com atenção ao caminho da água. Pingadeiras orientam o desprendimento da água junto às bordas. Rufo e calha não têm a mesma função: o rufo trata encontros e arremates da cobertura, enquanto a calha recolhe e conduz a água recebida do telhado.
+Os sinais de que o encontro precisa de atenção
+Informe se a umidade surge junto a uma parede, chaminé, borda ou mudança de nível do telhado. Mancha no lado de dentro ou umidade no muro merece avaliação: o ponto em que a água aparece nem sempre é o ponto onde entrou. Uma foto ampla tirada de local seguro ajuda a entender o contexto. Não suba ao telhado para investigar por conta própria.
+Por que selante sozinho nem sempre resolve
+A aplicação de selante isoladamente não corrige todo tipo de infiltração. Uma emenda deteriorada e um encontro com geometria inadequada pedem avaliações diferentes, por isso evite pedir apenas uma camada de vedante antes de avaliar o detalhe completo. A avaliação precisa distinguir o que é falha de vedação, o que é perfil inadequado e o que envolve telhas ou revestimento próximos.
+O que a proposta deve descrever
+A proposta deve descrever o perfil, o material e os pontos de fixação e vedação previstos, porque o formato do arremate precisa acompanhar os elementos existentes e não há um desenho único adequado a todos os encontros da cobertura. Verifique se haverá correção do revestimento da parede, retirada de peças antigas ou reparo em telhas próximas, e deixe claro quem executa cada etapa e quais acabamentos fazem parte da entrega, para não comparar propostas de escopos diferentes.
+Como pedir a avaliação da Acquatec
+Localize o encontro da cobertura com a parede, informe se já houve aplicação de vedante e diga onde a umidade aparece. Peça descrição de perfil, fixação e acabamento. O atendimento, a visita, os preços, os prazos e a garantia dependem de confirmação e proposta. Emendas, sobreposições, fixação e compatibilidade dos materiais precisam ser avaliadas em conjunto.
+Rufo e calha têm a mesma função?
+Não. O rufo trata encontros e arremates da cobertura; a calha recolhe e conduz a água recebida do telhado.
+Aplicar selante basta para resolver?
+Isso depende da origem da falha. Uma emenda deteriorada e um encontro com geometria inadequada pedem avaliações diferentes.
+É possível trocar só um trecho?
+A possibilidade depende da extensão do dano, compatibilidade das peças e condições dos trechos próximos. A vistoria deve definir essa abrangência.
+A mancha na parede é sempre problema do rufo?
+Não necessariamente. O ponto em que a água aparece nem sempre é o ponto onde entrou, e a inspeção precisa considerar cobertura, calhas, rufos e outras possíveis fontes.
+O que informar ao pedir o orçamento de rufos?
+Localize o encontro da cobertura com a parede, informe se já houve aplicação de vedante e peça descrição de perfil, fixação e acabamento.
+Fontes: https://alwitra.de/en/service/downloads/installation-instructions, https://www.building.govt.nz/projects-and-consents/sign-off-and-maintenance/protecting-your-investment
+### Captação de água da chuva em Curitiba: como funciona e o que avaliar
+A captação aproveita a água recebida pelo telhado para usos definidos em projeto. Entenda o sistema completo, por que a água não deve ser presumida potável e o que levar ao orçamento.
+Começar pelo uso pretendido
+Diga se deseja aproveitar água para limpeza, rega ou outro uso não potável. A demanda e o espaço disponível ajudam a orientar o estudo. Antes de escolher o reservatório, confirme quais usos serão atendidos e como será feito o controle da qualidade da água. A água recolhida do telhado não deve ser presumida potável.
+O sistema completo: do telhado ao reservatório
+A captação de água da chuva deve ligar cobertura, calhas, condução e armazenamento a um uso definido. A proposta deve explicar captação, tratamento previsto, armazenamento, extravasamento e distribuição. Também é importante definir a identificação das tubulações e impedir ligações que possam contaminar a água potável. Cada componente precisa ser acessível para manutenção.
+Calhas, filtros e reservatório precisam conversar
+Coletar e conduzir água é apenas uma etapa: o aproveitamento exige avaliar armazenamento, qualidade e distribuição, por isso instalar apenas uma calha não permite o reúso. Reservação, filtragem e manutenção precisam ser dimensionadas conforme a finalidade. O armazenamento deve permanecer protegido contra entrada de animais e resíduos.
+O que avaliar antes de decidir
+Economia e volume aproveitado dependem da chuva, da área coletora, da demanda e das condições de operação. A escolha do reservatório deve considerar disponibilidade de chuva, área de captação, demanda e espaço: não há capacidade universal para todo imóvel. A viabilidade e eventual economia dependem da cobertura, da chuva e da demanda do imóvel.
+Como pedir a avaliação da Acquatec
+Liste os usos pretendidos, informe o espaço disponível para reservatório e confirme a separação e a identificação das redes. Peça que a proposta explique cada componente do sistema e como será feita a manutenção. O atendimento, a visita, os preços, os prazos e a garantia dependem de confirmação e proposta. Não presuma que a água captada sirva para todos os usos.
+Posso beber a água coletada do telhado?
+Não a considere potável. O serviço descrito aqui trata de aproveitamento para usos não potáveis definidos em projeto.
+Instalar apenas uma calha já permite o reúso?
+Não. Coletar e conduzir água é apenas uma etapa; o aproveitamento exige avaliar armazenamento, qualidade e distribuição.
+Qual tamanho de reservatório escolher?
+A escolha deve considerar disponibilidade de chuva, área de captação, demanda e espaço. Não há capacidade universal para todo imóvel.
+A captação funciona em qualquer telhado?
+A viabilidade depende da cobertura, da área coletora, da chuva e da demanda do imóvel. A avaliação deve considerar esses fatores antes de definir o sistema.
+O que informar ao pedir o orçamento de captação?
+Liste os usos pretendidos, informe o espaço disponível para reservatório e confirme a separação e a identificação das redes.
+Fontes: https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/habitacao/reforma-casa-brasil/arquivos/guia_famlia_beneficiria_final.pdf, https://www.building.govt.nz/projects-and-consents/sign-off-and-maintenance/protecting-your-investment, https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadoras/normas-regulamentadoras-vigentes/norma-regulamentadora-no-35-nr-35
 
 ### Calha de alumínio ou galvanizada: qual escolher em Curitiba?
 Alumínio, aço galvanizado e PVC têm aplicações distintas. Entenda o que pesar na escolha da calha em Curitiba e o que levar ao orçamento.

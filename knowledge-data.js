@@ -1297,5 +1297,153 @@ export const BLOG_ARTICLES = [
         "label": "Checklist de avaliação e manutenção do telhado"
       }
     ]
+  },
+  {
+    "slug": "rufos-e-pingadeiras-protecao-do-telhado",
+    "title": "Rufos e pingadeiras: a proteção dos encontros do telhado em Curitiba",
+    "description": "Rufos protegem os encontros da cobertura com paredes e outros elementos, e pingadeiras orientam a água junto às bordas. Entenda os sinais de infiltração, o que a avaliação verifica e o que pedir na proposta.",
+    "publishedDate": "2026-12-07",
+    "serviceIds": [
+      "rufos"
+    ],
+    "cover": "/assets/blog/capa-rufos-e-pingadeiras.svg",
+    "sections": [
+      {
+        "title": "O que são rufos e pingadeiras",
+        "text": "Rufos e acabamentos fazem a transição entre a cobertura e paredes, platibandas ou outros elementos, e a solução deve ser definida para cada encontro, com atenção ao caminho da água. Pingadeiras orientam o desprendimento da água junto às bordas. Rufo e calha não têm a mesma função: o rufo trata encontros e arremates da cobertura, enquanto a calha recolhe e conduz a água recebida do telhado."
+      },
+      {
+        "title": "Os sinais de que o encontro precisa de atenção",
+        "text": "Informe se a umidade surge junto a uma parede, chaminé, borda ou mudança de nível do telhado. Mancha no lado de dentro ou umidade no muro merece avaliação: o ponto em que a água aparece nem sempre é o ponto onde entrou. Uma foto ampla tirada de local seguro ajuda a entender o contexto. Não suba ao telhado para investigar por conta própria."
+      },
+      {
+        "title": "Por que selante sozinho nem sempre resolve",
+        "text": "A aplicação de selante isoladamente não corrige todo tipo de infiltração. Uma emenda deteriorada e um encontro com geometria inadequada pedem avaliações diferentes, por isso evite pedir apenas uma camada de vedante antes de avaliar o detalhe completo. A avaliação precisa distinguir o que é falha de vedação, o que é perfil inadequado e o que envolve telhas ou revestimento próximos."
+      },
+      {
+        "title": "O que a proposta deve descrever",
+        "text": "A proposta deve descrever o perfil, o material e os pontos de fixação e vedação previstos, porque o formato do arremate precisa acompanhar os elementos existentes e não há um desenho único adequado a todos os encontros da cobertura. Verifique se haverá correção do revestimento da parede, retirada de peças antigas ou reparo em telhas próximas, e deixe claro quem executa cada etapa e quais acabamentos fazem parte da entrega, para não comparar propostas de escopos diferentes."
+      },
+      {
+        "title": "Como pedir a avaliação da Acquatec",
+        "text": "Localize o encontro da cobertura com a parede, informe se já houve aplicação de vedante e diga onde a umidade aparece. Peça descrição de perfil, fixação e acabamento. O atendimento, a visita, os preços, os prazos e a garantia dependem de confirmação e proposta. Emendas, sobreposições, fixação e compatibilidade dos materiais precisam ser avaliadas em conjunto."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Rufo e calha têm a mesma função?",
+        "answer": "Não. O rufo trata encontros e arremates da cobertura; a calha recolhe e conduz a água recebida do telhado."
+      },
+      {
+        "question": "Aplicar selante basta para resolver?",
+        "answer": "Isso depende da origem da falha. Uma emenda deteriorada e um encontro com geometria inadequada pedem avaliações diferentes."
+      },
+      {
+        "question": "É possível trocar só um trecho?",
+        "answer": "A possibilidade depende da extensão do dano, compatibilidade das peças e condições dos trechos próximos. A vistoria deve definir essa abrangência."
+      },
+      {
+        "question": "A mancha na parede é sempre problema do rufo?",
+        "answer": "Não necessariamente. O ponto em que a água aparece nem sempre é o ponto onde entrou, e a inspeção precisa considerar cobertura, calhas, rufos e outras possíveis fontes."
+      },
+      {
+        "question": "O que informar ao pedir o orçamento de rufos?",
+        "answer": "Localize o encontro da cobertura com a parede, informe se já houve aplicação de vedante e peça descrição de perfil, fixação e acabamento."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Alwitra: instruções de instalação de acabamentos e rufos (em inglês)",
+        "url": "https://alwitra.de/en/service/downloads/installation-instructions"
+      },
+      {
+        "label": "Building Performance: manutenção da edificação (em inglês)",
+        "url": "https://www.building.govt.nz/projects-and-consents/sign-off-and-maintenance/protecting-your-investment"
+      }
+    ],
+    "relatedGuides": [
+      {
+        "slug": "vai-fazer-uma-cobertura-caminho-da-agua",
+        "label": "Vai fazer uma cobertura? O caminho da água"
+      },
+      {
+        "slug": "checklist-avaliacao-e-manutencao-telhado",
+        "label": "Checklist de avaliação e manutenção do telhado"
+      }
+    ]
+  },
+  {
+    "slug": "captacao-de-agua-da-chuva-como-funciona",
+    "title": "Captação de água da chuva em Curitiba: como funciona e o que avaliar",
+    "description": "A captação aproveita a água recebida pelo telhado para usos definidos em projeto. Entenda o sistema completo, por que a água não deve ser presumida potável e o que levar ao orçamento.",
+    "publishedDate": "2026-12-07",
+    "serviceIds": [
+      "captacao"
+    ],
+    "cover": "/assets/blog/capa-captacao-de-agua-da-chuva.svg",
+    "sections": [
+      {
+        "title": "Começar pelo uso pretendido",
+        "text": "Diga se deseja aproveitar água para limpeza, rega ou outro uso não potável. A demanda e o espaço disponível ajudam a orientar o estudo. Antes de escolher o reservatório, confirme quais usos serão atendidos e como será feito o controle da qualidade da água. A água recolhida do telhado não deve ser presumida potável."
+      },
+      {
+        "title": "O sistema completo: do telhado ao reservatório",
+        "text": "A captação de água da chuva deve ligar cobertura, calhas, condução e armazenamento a um uso definido. A proposta deve explicar captação, tratamento previsto, armazenamento, extravasamento e distribuição. Também é importante definir a identificação das tubulações e impedir ligações que possam contaminar a água potável. Cada componente precisa ser acessível para manutenção."
+      },
+      {
+        "title": "Calhas, filtros e reservatório precisam conversar",
+        "text": "Coletar e conduzir água é apenas uma etapa: o aproveitamento exige avaliar armazenamento, qualidade e distribuição, por isso instalar apenas uma calha não permite o reúso. Reservação, filtragem e manutenção precisam ser dimensionadas conforme a finalidade. O armazenamento deve permanecer protegido contra entrada de animais e resíduos."
+      },
+      {
+        "title": "O que avaliar antes de decidir",
+        "text": "Economia e volume aproveitado dependem da chuva, da área coletora, da demanda e das condições de operação. A escolha do reservatório deve considerar disponibilidade de chuva, área de captação, demanda e espaço: não há capacidade universal para todo imóvel. A viabilidade e eventual economia dependem da cobertura, da chuva e da demanda do imóvel."
+      },
+      {
+        "title": "Como pedir a avaliação da Acquatec",
+        "text": "Liste os usos pretendidos, informe o espaço disponível para reservatório e confirme a separação e a identificação das redes. Peça que a proposta explique cada componente do sistema e como será feita a manutenção. O atendimento, a visita, os preços, os prazos e a garantia dependem de confirmação e proposta. Não presuma que a água captada sirva para todos os usos."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Posso beber a água coletada do telhado?",
+        "answer": "Não a considere potável. O serviço descrito aqui trata de aproveitamento para usos não potáveis definidos em projeto."
+      },
+      {
+        "question": "Instalar apenas uma calha já permite o reúso?",
+        "answer": "Não. Coletar e conduzir água é apenas uma etapa; o aproveitamento exige avaliar armazenamento, qualidade e distribuição."
+      },
+      {
+        "question": "Qual tamanho de reservatório escolher?",
+        "answer": "A escolha deve considerar disponibilidade de chuva, área de captação, demanda e espaço. Não há capacidade universal para todo imóvel."
+      },
+      {
+        "question": "A captação funciona em qualquer telhado?",
+        "answer": "A viabilidade depende da cobertura, da área coletora, da chuva e da demanda do imóvel. A avaliação deve considerar esses fatores antes de definir o sistema."
+      },
+      {
+        "question": "O que informar ao pedir o orçamento de captação?",
+        "answer": "Liste os usos pretendidos, informe o espaço disponível para reservatório e confirme a separação e a identificação das redes."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ministério das Cidades: uso, conservação e manutenção da moradia",
+        "url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/habitacao/reforma-casa-brasil/arquivos/guia_famlia_beneficiria_final.pdf"
+      },
+      {
+        "label": "Building Performance: manutenção da edificação (em inglês)",
+        "url": "https://www.building.govt.nz/projects-and-consents/sign-off-and-maintenance/protecting-your-investment"
+      }
+    ],
+    "relatedGuides": [
+      {
+        "slug": "calha-transbordando-causas-e-avaliacao",
+        "label": "Calha transbordando: causas e avaliação"
+      },
+      {
+        "slug": "checklist-avaliacao-e-manutencao-telhado",
+        "label": "Checklist de avaliação e manutenção do telhado"
+      }
+    ]
   }
 ];
