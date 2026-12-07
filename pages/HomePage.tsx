@@ -7,6 +7,7 @@ import { buildGraph, createWebPageSchema, createFAQSchema } from '../utils/seo-s
 import { CONTACT } from '../site-config.js';
 import { JOURNEY_PATH } from '../customer-journey.js';
 import { FAQS, SERVICES } from '../constants';
+import { BLOG_ARTICLES } from '../knowledge-data.js';
 import ServicesSection from '../components/ServicesSection';
 import RainDiagram from '../components/RainDiagram';
 import ContactForm from '../components/ContactForm';
@@ -64,6 +65,7 @@ export default function HomePage() {
     </div></section>
     <RainDiagram />
     <section className="section soft"><div className="wrap reading"><span className="eyebrow">Guias para decidir</span><h2>Entenda antes de reformar.</h2><p>Manta térmica, condensação, drenagem e manutenção: consulte explicações, perguntas frequentes e critérios para conversar sobre seu imóvel.</p><Link className="btn btn-light" to="/guias">Explorar guias de telhados</Link></div></section>
+    <section className="section"><div className="wrap"><span className="eyebrow">Do blog</span><h2>Calhas e telhados no dia a dia.</h2><p className="reading">Artigos práticos sobre sinais de problema, comparação de materiais e como pedir uma avaliação em Curitiba.</p><div className="knowledge-grid">{BLOG_ARTICLES.map(a=><article className="knowledge-card" key={a.slug}><h2><Link to={'/blog/'+a.slug}>{a.title}</Link></h2><p>{a.description}</p><Link to={'/blog/'+a.slug}>Ler o artigo ↗</Link></article>)}</div><p><Link to="/blog">Ver todos os artigos do blog</Link></p></div></section>
     <GallerySection />
     <section className="section classic-video"><div className="wrap reading"><div><span className="eyebrow">Veja o acervo</span><h2>Vídeo do acervo Acquatec</h2><p>Conheça o material publicado pela empresa.</p></div><iframe style={{width:'100%',aspectRatio:'16/9',border:0}} loading="lazy" src="https://www.youtube-nocookie.com/embed/V_91hDOAggc" title="Vídeo Acquatec Calhas e Telhados" allowFullScreen /></div></section>
     <section className="section classic-faq soft"><div className="wrap reading"><div><span className="eyebrow">Antes de contratar</span><h2>Informação para decidir com clareza.</h2><p>Perguntas antes do orçamento.</p><a className="classic-phone" href={CONTACT.phoneHref}>Ligar {CONTACT.phoneDisplay}</a></div><div className="faq">{FAQS.map(f=><details key={f.question}><summary>{f.question}</summary><p>{f.answer}</p></details>)}</div></div></section>

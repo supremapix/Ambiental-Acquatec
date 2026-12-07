@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Calha de alumínio ou galvanizada: qual escolher em Curitiba">
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6f9ec7"/>
+      <stop offset="0.65" stop-color="#c3d9ea"/>
+      <stop offset="1" stop-color="#eef6fb"/>
+    </linearGradient>
+    <linearGradient id="alu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2f5f8"/>
+      <stop offset="0.5" stop-color="#c9d4de"/>
+      <stop offset="1" stop-color="#9fb0c0"/>
+    </linearGradient>
+    <linearGradient id="galv" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8e8e8"/>
+      <stop offset="0.5" stop-color="#b9bcc0"/>
+      <stop offset="1" stop-color="#7d838c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sky2)"/>
+  <g opacity="0.5" fill="#ffffff">
+    <ellipse cx="240" cy="140" rx="120" ry="32"/>
+    <ellipse cx="900" cy="100" rx="110" ry="28"/>
+  </g>
+  <!-- título -->
+  <rect x="80" y="56" width="1040" height="150" rx="14" fill="#162e41" opacity="0.88"/>
+  <text x="120" y="121" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="bold" fill="#ffffff">Calha de alumínio</text>
+  <text x="120" y="178" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#cfe4f2">ou galvanizada? Qual escolher em Curitiba</text>
+  <!-- calha alumínio -->
+  <g>
+    <rect x="90" y="300" width="470" height="330" rx="16" fill="#ffffff" opacity="0.92"/>
+    <text x="325" y="352" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="bold" fill="#162e41">ALUMÍNIO</text>
+    <path d="M130 420 L520 420 L500 480 L150 480 Z" fill="url(#alu)"/>
+    <path d="M130 420 L520 420 L514 436 L136 436 Z" fill="#5f7d95"/>
+    <path d="M150 480 L500 480 L490 520 L160 520 Z" fill="#aeb9c6"/>
+    <path d="M160 520 L490 520 L482 556 L168 556 Z" fill="#8b98a8"/>
+    <path d="M330 556 L344 556 L344 600 L330 600 Z" fill="url(#alu)"/>
+    <text x="325" y="600" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#3c5a73">Leve • não enferruja</text>
+  </g>
+  <!-- calha galvanizada -->
+  <g>
+    <rect x="640" y="300" width="470" height="330" rx="16" fill="#ffffff" opacity="0.92"/>
+    <text x="875" y="352" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="bold" fill="#162e41">AÇO GALVANIZADO</text>
+    <path d="M680 420 L1070 420 L1050 480 L700 480 Z" fill="url(#galv)"/>
+    <path d="M680 420 L1070 420 L1064 436 L686 436 Z" fill="#5f7d95"/>
+    <g fill="#8a9097" opacity="0.7">
+      <circle cx="740" cy="452" r="7"/><circle cx="820" cy="446" r="6"/><circle cx="900" cy="454" r="7"/><circle cx="980" cy="448" r="6"/><circle cx="1040" cy="452" r="5"/>
+    </g>
+    <path d="M700 480 L1050 480 L1040 520 L710 520 Z" fill="#9aa0a8"/>
+    <path d="M710 520 L1040 520 L1032 556 L718 556 Z" fill="#7d838c"/>
+    <path d="M880 556 L894 556 L894 600 L880 600 Z" fill="url(#galv)"/>
+    <text x="875" y="600" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#3c5a73">Resistente • camada de zinco</text>
+  </g>
+  <!-- chuva -->
+  <g stroke="#6aa8d8" stroke-width="5" stroke-linecap="round" opacity="0.8">
+    <line x1="180" y1="680" x2="168" y2="716"/>
+    <line x1="330" y1="676" x2="318" y2="712"/>
+    <line x1="480" y1="682" x2="468" y2="718"/>
+    <line x1="720" y1="680" x2="708" y2="716"/>
+    <line x1="870" y1="676" x2="858" y2="712"/>
+    <line x1="1020" y1="682" x2="1008" y2="718"/>
+  </g>
+  <text x="600" y="762" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#162e41">A escolha depende do projeto e da exposição do imóvel.</text>
+  <!-- rodapé -->
+  <rect x="0" y="790" width="1200" height="110" fill="#162e41"/>
+  <rect x="0" y="790" width="1200" height="6" fill="#e8a33d"/>
+  <text x="48" y="838" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="bold" fill="#ffffff">ACQUATEC</text>
+  <text x="48" y="872" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#cfe4f2">Calhas e Telhados</text>
+  <text x="1152" y="842" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="bold" fill="#ffffff">(41) 99163-5740</text>
+  <text x="1152" y="876" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#cfe4f2">Bairro Fanny, Curitiba–PR</text>
+</svg>

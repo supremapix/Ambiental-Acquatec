@@ -6,8 +6,9 @@ import Footer from './components/Footer'
 import EngeumCoverage from './components/EngeumCoverage'
 import FloatingButtons from './components/FloatingButtons'
 import WeatherAlert from './components/WeatherAlert'
-import {ARTICLES} from './knowledge-data.js'
+import {ARTICLES,BLOG_ARTICLES} from './knowledge-data.js'
 import KnowledgePage from './pages/KnowledgePage'
+import BlogPage from './pages/BlogPage'
 import CustomerJourneyPage from './pages/CustomerJourneyPage'
 import {JOURNEY_PATH} from './customer-journey.js'
 import DirectoryPage from './pages/DirectoryPage'
@@ -121,6 +122,8 @@ const routes = [
   {path:'/servicos',element:<Layout><DirectoryPage kind="services" /></Layout>},
   {path:'/guias',element:<Layout><DirectoryPage kind="articles" /></Layout>},
   ...ARTICLES.map(a=>({path:'/guias/'+a.slug,element:<Layout><KnowledgePage articleSlug={a.slug}/></Layout>})),
+  {path:'/blog',element:<Layout><DirectoryPage kind="blog" /></Layout>},
+  ...BLOG_ARTICLES.map(a=>({path:'/blog/'+a.slug,element:<Layout><BlogPage articleSlug={a.slug}/></Layout>})),
   { path: '/404', element: <Layout><NotFoundPage /></Layout> },
   { path: '/regioes', element: <Layout><RegionsPage /></Layout> },
   { path: '/politica', element: <Layout><InfoPage kind="politica" /></Layout> },

@@ -1139,3 +1139,163 @@ export const ARTICLES = [
   }
 ];
 
+export const BLOG_ARTICLES = [
+  {
+    "slug": "limpeza-de-calhas-curitiba-quando-fazer",
+    "title": "Limpeza de calhas em Curitiba: quando fazer e os sinais de que passou da hora",
+    "description": "Folhas, transbordo e manchas na parede: saiba quando a calha precisa de limpeza em Curitiba, o que a avaliação verifica e como pedir a visita da Acquatec.",
+    "publishedDate": "2026-12-07",
+    "serviceIds": [
+      "calhas",
+      "manutencao"
+    ],
+    "cover": "/assets/blog/capa-limpeza-de-calhas-curitiba.svg",
+    "sections": [
+      {
+        "title": "Os sinais de que a calha precisa de limpeza",
+        "text": "O sinal mais comum é a água transbordando do beiral durante a chuva, em vez de descer pelo condutor. Água escorrendo pela parede, manchas de umidade perto do beiral, folhas visíveis acumuladas e calha com peso aparente também pedem atenção. Anote se o problema aparece em toda chuva ou apenas nas mais intensas, e em qual trecho do imóvel ele acontece: essa informação orienta a avaliação."
+      },
+      {
+        "title": "Por que a calha entope em Curitiba",
+        "text": "Folhas de árvores, galhos e resíduos trazidos pelo vento se acumulam na calha e nos condutores, e as pancadas de chuva do verão pedem escoamento livre. Poeira e detritos também se depositam com o tempo. Em imóveis com muitas árvores por perto, o acúmulo é mais rápido; em coberturas sem vegetação próxima, o intervalo costuma ser maior. A frequência deve ser ajustada à presença de árvores, resíduos e ao histórico do imóvel."
+      },
+      {
+        "title": "O que a limpeza e a avaliação verificam",
+        "text": "A limpeza remove folhas e resíduos da calha e dos condutores. A avaliação verifica emendas, suportes, declividade e pontos de saída, porque transbordamento não significa automaticamente que toda a calha deve ser trocada. Peça que a avaliação diferencie obstrução, vazamento nas emendas, deformação e insuficiência de escoamento: essa distinção permite comparar propostas com o mesmo objetivo."
+      },
+      {
+        "title": "Quando verificar: depois de quê",
+        "text": "Vale verificar a calha depois de períodos de queda de folhas e depois de chuvas intensas, quando o transbordo aparece. Em vez de presumir um intervalo igual para todos os imóveis, combine um plano de inspeção com a equipe: registre as datas das limpezas e os sinais observados, e leve esse histórico na próxima conversa. Fotos feitas de local seguro ajudam a mostrar onde a água transborda."
+      },
+      {
+        "title": "Como pedir a avaliação da Acquatec",
+        "text": "Informe município, bairro, tipo de telha e os sinais observados, e diga se o transbordo acontece em toda chuva ou só nas mais intensas. Relate reformas que alteraram a área da cobertura, quando houver. O atendimento, a visita, os preços, os prazos e a garantia dependem de confirmação e proposta. Não suba ao telhado para investigar por conta própria: o acesso à cobertura é assunto para a equipe responsável."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "De quanto em quanto tempo limpar a calha?",
+        "answer": "A frequência deve ser ajustada à presença de árvores, resíduos e ao histórico do imóvel. Combine um plano de inspeção em vez de presumir um intervalo igual para todos."
+      },
+      {
+        "question": "Calha transbordando precisa ser trocada?",
+        "answer": "Não necessariamente. Transbordamento não significa automaticamente que toda a calha deve ser trocada. Peça que a avaliação diferencie obstrução, vazamento nas emendas, deformação e insuficiência de escoamento."
+      },
+      {
+        "question": "Posso limpar a calha sozinho?",
+        "answer": "Não suba ao telhado para investigar por conta própria. O trabalho em altura exige avaliação, equipamento e acesso seguro; peça que a equipe responsável faça a verificação."
+      },
+      {
+        "question": "A limpeza resolve a mancha na parede?",
+        "answer": "A limpeza resolve a obstrução, mas a mancha indica que a água passou por onde não devia. O ponto de entrada precisa de diagnóstico: anote quando a mancha aparece e se há relação com chuva e vento."
+      },
+      {
+        "question": "O que informar ao pedir o orçamento da limpeza?",
+        "answer": "Indique onde ocorre o transbordamento, informe se o problema aparece em toda chuva ou apenas nas mais intensas, e relate reformas que alteraram a área da cobertura."
+      }
+    ],
+    "sources": [
+      {
+        "label": "AltoQi: dimensionamento de calhas pluviais",
+        "url": "https://suporte.altoqi.com.br/hc/pt-br/articles/360040820014"
+      },
+      {
+        "label": "Building Performance: manutenção da edificação (em inglês)",
+        "url": "https://www.building.govt.nz/projects-and-consents/sign-off-and-maintenance/protecting-your-investment"
+      },
+      {
+        "label": "Ministério do Trabalho e Emprego: NR-35, trabalho em altura",
+        "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadoras/normas-regulamentadoras-vigentes/norma-regulamentadora-no-35-nr-35"
+      }
+    ],
+    "relatedGuides": [
+      {
+        "slug": "calha-transbordando-causas-e-avaliacao",
+        "label": "Calha transbordando: causas e avaliação"
+      },
+      {
+        "slug": "checklist-avaliacao-e-manutencao-telhado",
+        "label": "Checklist de avaliação e manutenção do telhado"
+      }
+    ]
+  },
+  {
+    "slug": "calha-de-aluminio-ou-galvanizada-qual-escolher",
+    "title": "Calha de alumínio ou galvanizada: qual escolher em Curitiba?",
+    "description": "Alumínio, aço galvanizado e PVC têm aplicações distintas. Entenda o que pesar na escolha da calha em Curitiba e o que levar ao orçamento.",
+    "publishedDate": "2026-12-07",
+    "serviceIds": [
+      "calhas",
+      "rufos"
+    ],
+    "cover": "/assets/blog/capa-calha-aluminio-ou-galvanizada.svg",
+    "sections": [
+      {
+        "title": "A escolha começa no projeto, não na loja",
+        "text": "Alumínio, aço galvanizado e PVC têm aplicações distintas; a escolha depende do projeto e da exposição. A avaliação considera a área do telhado, os pontos de saída, a inclinação e as condições de fixação, porque medir só o comprimento do beiral não define a capacidade necessária. O orçamento precisa indicar a solução de drenagem proposta e os pontos de descarga, em vez de tratar qualquer material como equivalente."
+      },
+      {
+        "title": "Alumínio, aço galvanizado e PVC: o que comparar",
+        "text": "Compare os materiais pelos mesmos critérios: peso, resistência à corrosão, fixação, dilatação e facilidade de manutenção. O alumínio é leve e não enferruja; o aço galvanizado é o aço com camada de zinco, resistente e muito usado em coberturas; o PVC é leve e não corrói, mas pede atenção aos suportes e à dilatação. Nenhum material vence em todos os casos: confira o modelo exato, as condições do imóvel e o custo de todo o conjunto."
+      },
+      {
+        "title": "Curitiba e região: exposição e manutenção",
+        "text": "Em Curitiba, folhas de árvores, chuvas intensas e a umidade pedem atenção às emendas e aos condutores em qualquer material. A frequência de limpeza e inspeção deve ser ajustada à presença de árvores, resíduos e ao histórico do imóvel. Na entrega, peça orientações para acompanhar o funcionamento a partir de local seguro e registre onde a água deve sair, para facilitar futuras inspeções."
+      },
+      {
+        "title": "O que pedir no orçamento",
+        "text": "Peça o mesmo escopo para todas as propostas: material, formato, suportes, condutores, instalação, acesso e serviços de retirada incluídos. Verifique quais itens estão excluídos e quem responde por eles. Informe o tipo de telha, a área aproximada da cobertura e onde a água transborda hoje, se houver sinal. Preço, prazo, materiais e condições de garantia devem constar na proposta."
+      },
+      {
+        "title": "Quando a troca faz sentido",
+        "text": "A troca faz sentido quando a avaliação mostra deformação, vazamento nas emendas que não se resolve com ajuste, ou insuficiência de escoamento para a área do telhado. Obstrução por folhas e resíduos, por outro lado, se resolve com limpeza. Peça que a avaliação diferencie esses casos antes de decidir, e compare propostas com o mesmo objetivo."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Qual calha dura mais: alumínio ou galvanizada?",
+        "answer": "Não há uma resposta única. A duração depende do material, da exposição, da instalação e da manutenção. A proposta deve identificar o produto e a finalidade da instalação, em vez de tratar qualquer material como equivalente."
+      },
+      {
+        "question": "Calha maior resolve qualquer transbordamento?",
+        "answer": "Não. Saídas e condutores também precisam comportar a água, e obstruções ou problemas de declividade podem continuar presentes."
+      },
+      {
+        "question": "Posso comparar orçamentos apenas pelo metro linear?",
+        "answer": "Não é uma comparação completa. Verifique material, formato, suportes, condutores, instalação, acesso e serviços de retirada incluídos."
+      },
+      {
+        "question": "O alumínio enferruja?",
+        "answer": "O alumínio não enferruja como o aço, mas ainda precisa de fixação e vedação adequadas e de inspeção das emendas. A escolha depende do projeto e da exposição do imóvel."
+      },
+      {
+        "question": "O que informar ao pedir o orçamento da calha?",
+        "answer": "Informe município, bairro, tipo de telha, área aproximada da cobertura e onde a água transborda, se houver sinal. Fotos feitas de local seguro ajudam na conversa inicial."
+      }
+    ],
+    "sources": [
+      {
+        "label": "AltoQi: dimensionamento de calhas pluviais",
+        "url": "https://suporte.altoqi.com.br/hc/pt-br/articles/360040820014"
+      },
+      {
+        "label": "Building Performance: manutenção da edificação (em inglês)",
+        "url": "https://www.building.govt.nz/projects-and-consents/sign-off-and-maintenance/protecting-your-investment"
+      }
+    ],
+    "relatedGuides": [
+      {
+        "slug": "calha-transbordando-causas-e-avaliacao",
+        "label": "Calha transbordando: causas e avaliação"
+      },
+      {
+        "slug": "qual-telha-usar-curitiba",
+        "label": "Qual telha usar? Cerâmica, fibrocimento, metal ou concreto"
+      },
+      {
+        "slug": "checklist-avaliacao-e-manutencao-telhado",
+        "label": "Checklist de avaliação e manutenção do telhado"
+      }
+    ]
+  }
+];
