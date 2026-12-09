@@ -3,7 +3,8 @@ import './styles.css'
 import { ViteReactSSG } from 'vite-react-ssg'
 import Header from './components/Header'
 import Footer from './components/Footer'
-import EngeumCoverage from './components/EngeumCoverage'
+import EngeumCoverage, {EngeumServicesPage} from './components/EngeumCoverage'
+import {ENGEUM_PATH} from './engeum-contact.js'
 import FloatingButtons from './components/FloatingButtons'
 import WeatherAlert from './components/WeatherAlert'
 import {ARTICLES,BLOG_ARTICLES} from './knowledge-data.js'
@@ -83,7 +84,7 @@ const roofCases: Record<string, { title: string; text: string; guide: string; la
   }
 }
 
-const Layout = ({ children, localKey, showEngeum = false }: { children: React.ReactNode; localKey?: string; showEngeum?: boolean }) => {
+const Layout = ({ children, localKey, showEngeum = false, exclusiveEngeum = false }: { children: React.ReactNode; localKey?: string; showEngeum?: boolean; exclusiveEngeum?: boolean }) => {
   const roofCase = localKey ? roofCases[localKey] : undefined;
   return (
   <div className="font-sans antialiased text-gray-800 bg-white min-h-screen flex flex-col">
@@ -112,12 +113,13 @@ const Layout = ({ children, localKey, showEngeum = false }: { children: React.Re
       {showEngeum && <EngeumCoverage />}
     </main>
     <Footer />
-    <FloatingButtons />
+    <FloatingButtons exclusiveEngeum={exclusiveEngeum} />
   </div>
   )
 }
 
 const routes = [
+  {path:ENGEUM_PATH, element:<Layout exclusiveEngeum><EngeumServicesPage /></Layout>},
   {path:JOURNEY_PATH, element:<Layout><CustomerJourneyPage /></Layout>},
   {path:'/servicos',element:<Layout><DirectoryPage kind="services" /></Layout>},
   {path:'/guias',element:<Layout><DirectoryPage kind="articles" /></Layout>},
