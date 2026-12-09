@@ -1445,5 +1445,171 @@ export const BLOG_ARTICLES = [
         "label": "Checklist de avaliação e manutenção do telhado"
       }
     ]
-  }
+  },
+{
+  "cover": "/assets/blog/capa-manta-termica-telhado.svg",
+  "description": "A manta térmica refletiva atua sobre o calor que atravessa a cobertura, mas não é impermeabilização nem elimina goteiras. Entenda quando ela é indicada em Curitiba, o que a avaliação verifica e o que pedir na proposta.",
+  "faqs": [
+    {
+      "answer": "Não. Uma solução térmica busca limitar a transferência de calor; a manta asfáltica é um sistema de impermeabilização. Algumas mantas asfálticas possuem alumínio, mas isso não torna os sistemas intercambiáveis.",
+      "question": "Manta térmica é igual a manta asfáltica?"
+    },
+    {
+      "answer": "Depende do sistema escolhido e das condições de acesso. A necessidade de desmontagem deve ser confirmada na avaliação, antes de definir preço e prazo.",
+      "question": "É preciso retirar as telhas para instalar a manta?"
+    },
+    {
+      "answer": "Não se deve prometer isso. Telhas quebradas, encontros mal executados e outros pontos de entrada de água precisam de diagnóstico e reparo próprios.",
+      "question": "A manta térmica elimina goteiras?"
+    },
+    {
+      "answer": "Não há redução de temperatura garantida para todo imóvel. O desempenho depende do produto, da montagem e do espaço de ar previsto pelo fabricante.",
+      "question": "A manta garante uma redução fixa de temperatura?"
+    },
+    {
+      "answer": "Informe tipo de telha e presença de forro, descreva os horários de maior desconforto e eventuais manchas, e solicite especificação do material e escopo por escrito.",
+      "question": "O que informar ao pedir o orçamento da manta térmica?"
+    }
+  ],
+  "publishedDate": "2026-12-09",
+  "relatedGuides": [
+    {
+      "label": "Manta térmica ou manta asfáltica: qual é a diferença?",
+      "slug": "manta-termica-ou-manta-asfaltica"
+    },
+    {
+      "label": "Como melhorar o conforto térmico pelo telhado",
+      "slug": "como-melhorar-conforto-termico-telhado"
+    },
+    {
+      "label": "Condensação ou infiltração no telhado?",
+      "slug": "condensacao-ou-infiltracao-no-telhado"
+    }
+  ],
+  "sections": [
+    {
+      "text": "Comece dizendo se o desconforto é calor durante a tarde, frio, gotejamento ou uma combinação desses sinais. Manta térmica, reparo de vazamentos e impermeabilização têm funções diferentes. A proposta deve identificar o produto e a finalidade da instalação, em vez de tratar qualquer material aluminizado como equivalente. Em Curitiba, onde o verão tem tardes quentes e o inverno pede atenção ao frio, essa distinção evita contratar a solução errada para o problema certo.",
+      "title": "O problema que a manta térmica deve resolver"
+    },
+    {
+      "text": "A manta refletiva atua sobre a transferência de calor por radiação. Em sistemas refletivos, a superfície aluminizada trabalha com uma camada de ar prevista na montagem, e o desempenho depende do produto, da montagem e do espaço de ar previsto pelo fabricante — não apenas do brilho da manta. Espessura, composição, condições de instalação e dados técnicos devem ser comparados para o mesmo uso, e não há redução de temperatura garantida para todo imóvel.",
+      "title": "Como a manta refletiva trabalha"
+    },
+    {
+      "text": "Manta térmica não é sinônimo de impermeabilização e não se deve prometer que ela elimina goteiras. Telhas quebradas, encontros mal executados e outros pontos de entrada de água precisam de diagnóstico e reparo próprios. A manta também não deve esconder uma infiltração ainda sem diagnóstico: se há mancha no forro, primeiro se descobre por onde a água entra, depois se decide o sistema térmico.",
+      "title": "O que a manta não faz"
+    },
+    {
+      "text": "Antes de instalar, é necessário verificar telhas, acesso, ventilação, presença de umidade e compatibilidade dos materiais. A vistoria deve verificar também apoios, interferências, forro e possibilidade de desmontagem, respeitando as instruções do fabricante e considerando umidade e instalações elétricas. Se é preciso retirar as telhas, isso depende do sistema escolhido e das condições de acesso, e deve ser confirmado na avaliação, antes de definir preço e prazo.",
+      "title": "Instalação em cobertura existente: o que a vistoria verifica"
+    },
+    {
+      "title": "Manta, ventilação e forro: o conjunto importa",
+      "text": "A indicação do sistema depende da cobertura existente, do espaço disponível, da ventilação e do objetivo de conforto do imóvel. Por isso, informe se há forro, como o ambiente é usado e em quais horários o desconforto aparece: calor no fim da tarde, quarto quente à noite e umidade em dias frios são sinais diferentes, que podem pedir combinações diferentes de manta, ventilação e reparo. Comparar propostas pelo mesmo escopo — produto identificado, área, preparação e encontros — é o que permite decidir com critério, em vez de comparar apenas o nome genérico do material."
+    },
+    {
+      "text": "Informe município, bairro, tipo de telha e presença de forro, descreva os horários de maior desconforto e eventuais manchas, e envie fotos apenas de locais seguros. Peça identificação da manta, área considerada, preparação da cobertura, necessidade de remoção e recolocação de telhas, tratamento dos encontros, retirada de resíduos e condições de garantia, confirmando se reparos em telhas, rufos ou calhas estão incluídos ou são itens separados. O atendimento, a visita, os preços, os prazos e a garantia dependem de confirmação e proposta. Não suba ao telhado para investigar por conta própria.",
+      "title": "Como pedir a avaliação da Acquatec"
+    }
+  ],
+  "serviceIds": [
+    "manta-termica",
+    "manutencao"
+  ],
+  "slug": "manta-termica-telhado-curitiba-o-que-faz",
+  "sources": [
+    {
+      "label": "YourHome, Governo da Austrália: isolamento térmico (em inglês)",
+      "url": "https://www.yourhome.gov.au/passive-design/insulation"
+    },
+    {
+      "label": "Ministério do Trabalho e Emprego: NR-35, trabalho em altura",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadoras/normas-regulamentadoras-vigentes/norma-regulamentadora-no-35-nr-35"
+    }
+  ],
+  "title": "Manta térmica no telhado em Curitiba: o que ela faz e o que não faz"
+},
+{
+  "cover": "/assets/blog/capa-telhado-metalico.svg",
+  "description": "Telhas metálicas simples e termoacústicas atendem a objetivos diferentes de fechamento e conforto. Entenda o que pesar na escolha em Curitiba, o papel da estrutura e da drenagem, e o que pedir na proposta.",
+  "faqs": [
+    {
+      "answer": "Não presuma isso. Confira a composição do produto e se a proposta inclui uma solução térmica complementar.",
+      "question": "Toda telha metálica tem isolamento?"
+    },
+    {
+      "answer": "A viabilidade depende da cobertura, dos acessos e do sistema escolhido. Avaliar isso junto com a obra pode evitar retrabalho.",
+      "question": "Uma manta pode ser instalada depois do telhado metálico?"
+    },
+    {
+      "answer": "Somente se isso estiver descrito. Telhas, estrutura, arremates e drenagem devem aparecer com escopo claro.",
+      "question": "O orçamento do telhado metálico inclui a estrutura?"
+    },
+    {
+      "answer": "Depende do uso do imóvel, do forro existente, dos horários de uso e dos incômodos com calor ou ruído. Telhas simples e termoacústicas atendem a objetivos diferentes de fechamento e conforto.",
+      "question": "Telha simples ou termoacústica: qual escolher?"
+    },
+    {
+      "answer": "Informe a função do ambiente e a existência de forro, peça identificação da telha e dos acessórios e confira se estrutura e drenagem estão no escopo.",
+      "question": "O que informar ao pedir o orçamento do telhado metálico?"
+    }
+  ],
+  "publishedDate": "2026-12-09",
+  "relatedGuides": [
+    {
+      "label": "Qual telha usar? Cerâmica, fibrocimento, metal ou concreto",
+      "slug": "qual-telha-usar-curitiba"
+    },
+    {
+      "label": "Como melhorar o conforto térmico pelo telhado",
+      "slug": "como-melhorar-conforto-termico-telhado"
+    },
+    {
+      "label": "Como planejar a construção do telhado",
+      "slug": "planejar-construcao-telhado"
+    }
+  ],
+  "sections": [
+    {
+      "text": "Informe se o espaço será residencial, comercial, depósito ou área de trabalho. Descreva forro existente, horários de uso e incômodos com calor ou ruído. Essas informações orientam a comparação entre soluções, sem escolher apenas pela aparência da telha. Um galpão de depósito e uma área de trabalho ocupada o dia todo pedem respostas diferentes da mesma cobertura.",
+      "title": "A escolha começa no uso do imóvel"
+    },
+    {
+      "text": "Telhas simples e termoacústicas atendem a objetivos diferentes de fechamento e conforto. Não presuma que toda telha metálica tem isolamento: confira a composição do produto e se a proposta inclui uma solução térmica complementar. A escolha considera vão, uso do imóvel e especificações do fabricante, e o conforto térmico deve entrar na definição do escopo desde o início, não como improviso depois da instalação.",
+      "title": "Telha simples e telha termoacústica: objetivos diferentes"
+    },
+    {
+      "text": "Coberturas metálicas exigem compatibilidade entre telhas, apoios, fixadores e inclinação. Telhados metálicos precisam ser avaliados como um conjunto de telhas, apoios, fixadores, arremates e drenagem, e drenagem e ventilação devem ser analisadas junto com a estrutura existente. Peça identificação do fabricante e modelo, além das recomendações de montagem aplicáveis: não transplante espaçamentos e fixações de outro modelo de telha para a sua cobertura.",
+      "title": "O telhado metálico é um conjunto, não só a telha"
+    },
+    {
+      "text": "Se o pedido inclui manta térmica, exaustão ou iluminação natural, solicite que esses itens sejam compatibilizados desde o início. Uma manta pode ser avaliada junto com a obra para evitar retrabalho, porque a viabilidade de instalar depois depende da cobertura, dos acessos e do sistema escolhido. Registre os materiais instalados e as orientações de manutenção ao final do serviço.",
+      "title": "Conforto, manta e iluminação: compatibilizar desde o início"
+    },
+    {
+      "title": "Drenagem e arremates no telhado metálico",
+      "text": "Trocar a telha sem olhar calhas, rufos e encontros com paredes deixa o caminho da água incompleto. A vistoria deve levantar apoios, inclinação e encontros, e a proposta deve dizer como ficam calhas, condutores e arremates na nova cobertura. Se o telhado atual já transborda ou mancha a parede, relate o sinal antes da troca: corrigir a drenagem junto com a cobertura evita que o problema antigo continue aparecendo sobre a telha nova."
+    },
+    {
+      "text": "Informe a função do ambiente e a existência de forro, peça identificação da telha e dos acessórios e confira se estrutura e drenagem estão no escopo. Telhas, estrutura, arremates e drenagem devem aparecer com escopo claro: o orçamento só inclui a estrutura se isso estiver descrito, e uma proposta de troca de telhas não é o mesmo que reforço estrutural completo. O atendimento, a visita, os preços, os prazos e a garantia dependem de confirmação e proposta. Não suba ao telhado para investigar por conta própria.",
+      "title": "Como pedir a avaliação da Acquatec"
+    }
+  ],
+  "serviceIds": [
+    "metalicos",
+    "manta-termica"
+  ],
+  "slug": "telhado-metalico-curitiba-simples-ou-termoacustica",
+  "sources": [
+    {
+      "label": "YourHome, Governo da Austrália: isolamento térmico (em inglês)",
+      "url": "https://www.yourhome.gov.au/passive-design/insulation"
+    },
+    {
+      "label": "Panisol: catálogo técnico de telhas e painéis metálicos",
+      "url": "https://www.panisol.com.br/wp-content/uploads/2020/11/Catalogo-Geral.pdf"
+    }
+  ],
+  "title": "Telhado metálico em Curitiba: telha simples ou termoacústica?"
+}
 ];
