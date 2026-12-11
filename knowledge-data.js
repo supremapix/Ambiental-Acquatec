@@ -1611,5 +1611,173 @@ export const BLOG_ARTICLES = [
     }
   ],
   "title": "Telhado metálico em Curitiba: telha simples ou termoacústica?"
+},
+{
+  "cover": "/assets/blog/capa-manutencao-de-telhados.svg",
+  "description": "Mancha no forro, goteira e telha deslocada nem sempre apontam a origem do problema. Veja o que registrar, o que a inspeção verifica e como pedir a avaliação da Acquatec.",
+  "faqs": [
+    {
+      "answer": "Não. A origem precisa ser investigada e pode envolver encontros com paredes, drenagem, tubulações ou condensação. A posição da mancha no forro, sozinha, não é a localização exata da falha.",
+      "question": "Mancha no teto sempre indica telha quebrada?"
+    },
+    {
+      "answer": "Fotos ajudam na triagem e no histórico. A definição final pode depender de visita, medidas e avaliação do acesso ao telhado.",
+      "question": "É possível fazer o orçamento só por foto?"
+    },
+    {
+      "answer": "Não suba ao telhado para preparar o pedido. Envie registros feitos do chão ou de áreas seguras e deixe o acesso para a equipe com planejamento adequado.",
+      "question": "Posso subir ao telhado para verificar antes da visita?"
+    },
+    {
+      "answer": "Pode incluir, conforme a vistoria: telhas, fixações, arremates e drenagem fazem parte do mesmo caminho da água. A proposta deve dizer o que está incluído e o que é item separado.",
+      "question": "Manutenção inclui calhas e rufos?"
+    },
+    {
+      "answer": "O orçamento é feito após a avaliação, porque depende das medidas, do material, do acesso e do que precisa ser reparado. Valores, prazos e garantia são informados por escrito na proposta.",
+      "question": "Qual é o preço da manutenção de telhado?"
+    }
+  ],
+  "publishedDate": "2026-12-11",
+  "relatedGuides": [
+    {
+      "label": "Checklist de avaliação e manutenção do telhado",
+      "slug": "checklist-avaliacao-e-manutencao-telhado"
+    },
+    {
+      "label": "Condensação ou infiltração no telhado?",
+      "slug": "condensacao-ou-infiltracao-no-telhado"
+    },
+    {
+      "label": "Troca de telhado: reparo ou substituição?",
+      "slug": "troca-de-telhado-reparo-ou-substituicao"
+    }
+  ],
+  "sections": [
+    {
+      "text": "Mancha no forro, goteira e telha deslocada são sinais, não diagnósticos. A água pode entrar por um encontro com a parede, por uma fixação ou por um ponto de drenagem e só aparecer dentro de casa a certa distância da falha. Por isso, a manutenção de telhados começa pela identificação do problema e do estado da cobertura, e não pela troca imediata da peça que parece culpada. Em Curitiba, com chuvas frequentes ao longo do ano, registrar quando o sinal aparece ajuda a separar infiltração de condensação e de transbordamento de calha.",
+      "title": "O sinal visível nem sempre é a origem"
+    },
+    {
+      "text": "Anote quando aparecem manchas ou pingos, os cômodos afetados e se há relação com chuva e vento. Fotos antigas e registros de reparos anteriores ajudam a montar o histórico da cobertura. Fotos feitas do chão ou de áreas seguras já servem para a triagem; não suba ao telhado para preparar o pedido, porque o acesso depende de avaliação de risco e de condições seguras de trabalho. Informe também o tipo de telha, se há forro e se o problema mudou depois de alguma obra ou temporal.",
+      "title": "O que registrar antes da visita"
+    },
+    {
+      "text": "A inspeção de manutenção considera telhas, fixações, encontros com paredes e pontos de passagem de água. Rufos, pingadeiras, calhas e condutores fazem parte do mesmo caminho da água: uma calha obstruída ou um arremate mal executado pode produzir o mesmo sintoma de uma telha quebrada. A avaliação também observa o estado dos apoios e das peças de arremate, porque um reparo pontual sobre uma base comprometida tende a não durar. Se surgirem indícios de problema estrutural, o escopo precisa prever avaliação profissional antes da intervenção.",
+      "title": "O que a inspeção verifica"
+    },
+    {
+      "text": "Peça que a proposta separe correções pontuais de uma revisão mais ampla da cobertura. A proposta deve distinguir reparos localizados de substituições de componentes, identificando as peças a substituir, os pontos a verificar e as limitações de acesso. Essa separação evita dois erros comuns: pagar por uma revisão completa quando um reparo resolve, ou corrigir só o sintoma quando o conjunto já pede uma intervenção maior. Preço, prazo e garantia dependem do escopo e devem vir por escrito na proposta, após a avaliação.",
+      "title": "Reparo localizado ou revisão mais ampla?"
+    },
+    {
+      "text": "Trabalho em altura exige planejamento, equipamentos adequados e condições seguras — a NR-35, do Ministério do Trabalho e Emprego, trata justamente desse tema. Telha molhada, inclinada ou fragilizada aumenta o risco de queda e de quebra de peças durante a própria inspeção. Por isso, combine a visita para um momento de tempo estável e deixe o acesso para a equipe com planejamento adequado, em vez de improvisar uma subida durante ou logo depois da chuva.",
+      "title": "Segurança no acesso ao telhado"
+    },
+    {
+      "text": "Envie pelo WhatsApp (41) 99163-5740 a cidade, o bairro e uma descrição do sinal: onde aparece, desde quando e em que situações. A Acquatec, no Bairro Fanny, em Curitiba, atende calhas e telhados e informa atendimento, visita, preços, prazos e garantia na proposta, após a avaliação. Guarde orçamento, fotos e a descrição do que foi executado, e combine como comunicar uma eventual recorrência dos sinais. A presença de uma localidade no guia do site não confirma agenda nem atendimento imediato.",
+      "title": "Como pedir a avaliação da Acquatec"
+    }
+  ],
+  "serviceIds": [
+    "manutencao",
+    "calhas",
+    "rufos"
+  ],
+  "slug": "manutencao-de-telhados-curitiba-sinais-e-avaliacao",
+  "sources": [
+    {
+      "label": "Building Performance, Governo da Nova Zelândia: controle da umidade (em inglês)",
+      "url": "https://www.building.govt.nz/getting-started/smarter-homes-guides/air-quality-moisture-and-ventilation/controlling-moisture-and-damp"
+    },
+    {
+      "label": "Ministério do Trabalho e Emprego: NR-35, trabalho em altura",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadoras/normas-regulamentadoras-vigentes/norma-regulamentadora-no-35-nr-35"
+    }
+  ],
+  "title": "Manutenção de telhados em Curitiba: sinais que pedem avaliação"
+},
+{
+  "cover": "/assets/blog/capa-exaustor-eolico.svg",
+  "description": "O exaustor eólico auxilia a renovação do ar usando a movimentação do vento, mas depende das entradas de ar e do dimensionamento. Entenda a indicação e o que avaliar.",
+  "faqs": [
+    {
+      "answer": "Não. Ele auxilia a renovação do ar usando a movimentação do vento, mas não é um equipamento de refrigeração com temperatura controlada.",
+      "question": "Exaustor eólico substitui o ar-condicionado?"
+    },
+    {
+      "answer": "É preciso avaliar entradas de ar, o percurso da circulação e as condições do local. Não se deve dimensionar apenas pelo tamanho do equipamento ou pela metragem.",
+      "question": "Funciona em qualquer ambiente fechado?"
+    },
+    {
+      "answer": "Podem ser avaliadas em conjunto: uma trata da circulação do ar e a outra do comportamento térmico da cobertura. A montagem deve ser compatibilizada.",
+      "question": "Exaustão e manta térmica podem ser combinadas?"
+    },
+    {
+      "answer": "Fixação, posição e vedação na cobertura precisam ser avaliadas e executadas de forma compatível com o tipo de telha, justamente para não criar ponto de entrada de água. O escopo deve vir descrito na proposta.",
+      "question": "A instalação pode causar vazamento?"
+    },
+    {
+      "answer": "O orçamento é feito após a avaliação, porque depende do dimensionamento, do tipo de cobertura e do acesso. Valores, prazos e garantia são informados por escrito na proposta.",
+      "question": "Qual é o preço do exaustor eólico instalado?"
+    }
+  ],
+  "publishedDate": "2026-12-11",
+  "relatedGuides": [
+    {
+      "label": "Como melhorar o conforto térmico pelo telhado",
+      "slug": "como-melhorar-conforto-termico-telhado"
+    },
+    {
+      "label": "Iluminação natural pelo telhado e conforto",
+      "slug": "iluminacao-natural-telhado-conforto"
+    },
+    {
+      "label": "Condensação ou infiltração no telhado?",
+      "slug": "condensacao-ou-infiltracao-no-telhado"
+    }
+  ],
+  "sections": [
+    {
+      "text": "Exaustores eólicos utilizam a movimentação do ar para auxiliar a renovação do ambiente: o vento gira o conjunto de aletas instalado na cobertura e favorece a saída do ar interno pela parte alta do telhado. É uma solução de ventilação, não de refrigeração — ele não equivale a ar-condicionado nem permite prometer temperatura fixa. Em Curitiba, ele costuma ser estudado para galpões, comércios, cozinhas e ambientes que acumulam calor ou umidade sob a cobertura.",
+      "title": "O que o exaustor eólico faz"
+    },
+    {
+      "text": "O exaustor faz parte de um caminho de circulação do ar. Se as entradas de ar são insuficientes ou estão bloqueadas, a saída pela cobertura também fica limitada. A avaliação deve esclarecer se o objetivo é ventilar o ambiente ocupado ou o espaço sob a cobertura, porque são problemas diferentes e pedem montagens diferentes. Portas, janelas, venezianas e outras aberturas existentes entram nessa conta.",
+      "title": "Entrada e saída de ar precisam funcionar juntas"
+    },
+    {
+      "text": "A seleção não deve se basear apenas no número de metros quadrados, sem considerar como o ar entra e sai. Informe área, pé-direito, ocupação e presença de fontes de calor ou umidade, além dos horários de uso do ambiente. O desempenho depende do vento, das entradas de ar e do dimensionamento do conjunto — por isso, quantidade e tamanho dos exaustores são definidos na avaliação, e não por uma regra única para todo imóvel.",
+      "title": "Dimensionamento não é só metragem"
+    },
+    {
+      "text": "Fixação, posição e vedação na cobertura precisam ser avaliadas antes da instalação. O corte e o arremate no telhado devem ser compatíveis com o tipo de telha — metálica, cerâmica ou fibrocimento — para não criar um novo ponto de entrada de água. Verifique também as condições de segurança para a instalação e como fica a manutenção futura do equipamento, incluindo o acesso ao telhado.",
+      "title": "Instalação na cobertura: fixação e vedação"
+    },
+    {
+      "text": "Exaustão e isolamento têm funções diferentes e podem ser estudados em conjunto: o exaustor trata da circulação do ar, enquanto a manta térmica atua sobre o calor que atravessa a cobertura. Combinar os dois pode fazer sentido em ambientes quentes, mas a montagem precisa ser compatibilizada na avaliação. Nenhum dos dois, isoladamente, garante uma redução fixa de temperatura para todo imóvel.",
+      "title": "Exaustão, manta térmica e conforto"
+    },
+    {
+      "text": "Descreva pelo WhatsApp (41) 99163-5740 o uso do ambiente, os horários de ocupação, as entradas de ar existentes e os sinais de calor ou umidade. A Acquatec, no Bairro Fanny, em Curitiba, avalia a indicação do exaustor eólico junto com a cobertura e informa atendimento, visita, preços, prazos e garantia na proposta. Não suba ao telhado para medir ou fotografar por conta própria; registros feitos de áreas seguras já ajudam na triagem.",
+      "title": "Como pedir a avaliação da Acquatec"
+    }
+  ],
+  "serviceIds": [
+    "eolicos",
+    "metalicos",
+    "manta-termica"
+  ],
+  "slug": "exaustor-eolico-curitiba-como-funciona",
+  "sources": [
+    {
+      "label": "Building Performance: ventilação passiva (em inglês)",
+      "url": "https://www.building.govt.nz/getting-started/smarter-homes-guides/air-quality-moisture-and-ventilation/passive-ventilation"
+    },
+    {
+      "label": "YourHome, Governo da Austrália: resfriamento passivo (em inglês)",
+      "url": "https://www.yourhome.gov.au/passive-design/passive-cooling"
+    }
+  ],
+  "title": "Exaustor eólico em Curitiba: como funciona e quando é indicado"
 }
 ];

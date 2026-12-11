@@ -39,6 +39,8 @@ Atendimento, visita, preços, prazos e garantia dependem de confirmação e prop
 - [Captação de água da chuva em Curitiba: como funciona e o que avaliar](https://www.acquateccalhas.com.br/blog/captacao-de-agua-da-chuva-como-funciona): A captação aproveita a água recebida pelo telhado para usos definidos em projeto. Entenda o sistema completo, por que a água não deve ser presumida potável e o que levar ao orçamento.
 - [Manta térmica no telhado em Curitiba: o que ela faz e o que não faz](https://www.acquateccalhas.com.br/blog/manta-termica-telhado-curitiba-o-que-faz): A manta térmica refletiva atua sobre o calor que atravessa a cobertura, mas não é impermeabilização nem elimina goteiras. Entenda quando ela é indicada em Curitiba, o que a avaliação verifica e o que pedir na proposta.
 - [Telhado metálico em Curitiba: telha simples ou termoacústica?](https://www.acquateccalhas.com.br/blog/telhado-metalico-curitiba-simples-ou-termoacustica): Telhas metálicas simples e termoacústicas atendem a objetivos diferentes de fechamento e conforto. Entenda o que pesar na escolha em Curitiba, o papel da estrutura e da drenagem, e o que pedir na proposta.
+- [Manutenção de telhados em Curitiba: sinais que pedem avaliação](https://www.acquateccalhas.com.br/blog/manutencao-de-telhados-curitiba-sinais-e-avaliacao): Mancha no forro, goteira e telha deslocada nem sempre apontam a origem do problema. Veja o que registrar, o que a inspeção verifica e como pedir a avaliação da Acquatec.
+- [Exaustor eólico em Curitiba: como funciona e quando é indicado](https://www.acquateccalhas.com.br/blog/exaustor-eolico-curitiba-como-funciona): O exaustor eólico auxilia a renovação do ar usando a movimentação do vento, mas depende das entradas de ar e do dimensionamento. Entenda a indicação e o que avaliar.
 
 ## Regiões e fontes
 https://www.acquateccalhas.com.br/regioes
@@ -510,6 +512,7 @@ A viabilidade depende da cobertura, da área coletora, da chuva e da demanda do 
 O que informar ao pedir o orçamento de captação?
 Liste os usos pretendidos, informe o espaço disponível para reservatório e confirme a separação e a identificação das redes.
 Fontes: https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/habitacao/reforma-casa-brasil/arquivos/guia_famlia_beneficiria_final.pdf, https://www.building.govt.nz/projects-and-consents/sign-off-and-maintenance/protecting-your-investment
+
 ### Manta térmica no telhado em Curitiba: o que ela faz e o que não faz
 A manta térmica refletiva atua sobre o calor que atravessa a cobertura, mas não é impermeabilização nem elimina goteiras. Entenda quando ela é indicada em Curitiba, o que a avaliação verifica e o que pedir na proposta.
 O problema que a manta térmica deve resolver
@@ -561,6 +564,57 @@ Depende do uso do imóvel, do forro existente, dos horários de uso e dos incôm
 O que informar ao pedir o orçamento do telhado metálico?
 Informe a função do ambiente e a existência de forro, peça identificação da telha e dos acessórios e confira se estrutura e drenagem estão no escopo.
 Fontes: https://www.yourhome.gov.au/passive-design/insulation, https://www.panisol.com.br/wp-content/uploads/2020/11/Catalogo-Geral.pdf
+### Manutenção de telhados em Curitiba: sinais que pedem avaliação
+Mancha no forro, goteira e telha deslocada nem sempre apontam a origem do problema. Veja o que registrar, o que a inspeção verifica e como pedir a avaliação da Acquatec.
+O sinal visível nem sempre é a origem
+Mancha no forro, goteira e telha deslocada são sinais, não diagnósticos. A água pode entrar por um encontro com a parede, por uma fixação ou por um ponto de drenagem e só aparecer dentro de casa a certa distância da falha. Por isso, a manutenção de telhados começa pela identificação do problema e do estado da cobertura, e não pela troca imediata da peça que parece culpada. Em Curitiba, com chuvas frequentes ao longo do ano, registrar quando o sinal aparece ajuda a separar infiltração de condensação e de transbordamento de calha.
+O que registrar antes da visita
+Anote quando aparecem manchas ou pingos, os cômodos afetados e se há relação com chuva e vento. Fotos antigas e registros de reparos anteriores ajudam a montar o histórico da cobertura. Fotos feitas do chão ou de áreas seguras já servem para a triagem; não suba ao telhado para preparar o pedido, porque o acesso depende de avaliação de risco e de condições seguras de trabalho. Informe também o tipo de telha, se há forro e se o problema mudou depois de alguma obra ou temporal.
+O que a inspeção verifica
+A inspeção de manutenção considera telhas, fixações, encontros com paredes e pontos de passagem de água. Rufos, pingadeiras, calhas e condutores fazem parte do mesmo caminho da água: uma calha obstruída ou um arremate mal executado pode produzir o mesmo sintoma de uma telha quebrada. A avaliação também observa o estado dos apoios e das peças de arremate, porque um reparo pontual sobre uma base comprometida tende a não durar. Se surgirem indícios de problema estrutural, o escopo precisa prever avaliação profissional antes da intervenção.
+Reparo localizado ou revisão mais ampla?
+Peça que a proposta separe correções pontuais de uma revisão mais ampla da cobertura. A proposta deve distinguir reparos localizados de substituições de componentes, identificando as peças a substituir, os pontos a verificar e as limitações de acesso. Essa separação evita dois erros comuns: pagar por uma revisão completa quando um reparo resolve, ou corrigir só o sintoma quando o conjunto já pede uma intervenção maior. Preço, prazo e garantia dependem do escopo e devem vir por escrito na proposta, após a avaliação.
+Segurança no acesso ao telhado
+Trabalho em altura exige planejamento, equipamentos adequados e condições seguras — a NR-35, do Ministério do Trabalho e Emprego, trata justamente desse tema. Telha molhada, inclinada ou fragilizada aumenta o risco de queda e de quebra de peças durante a própria inspeção. Por isso, combine a visita para um momento de tempo estável e deixe o acesso para a equipe com planejamento adequado, em vez de improvisar uma subida durante ou logo depois da chuva.
+Como pedir a avaliação da Acquatec
+Envie pelo WhatsApp (41) 99163-5740 a cidade, o bairro e uma descrição do sinal: onde aparece, desde quando e em que situações. A Acquatec, no Bairro Fanny, em Curitiba, atende calhas e telhados e informa atendimento, visita, preços, prazos e garantia na proposta, após a avaliação. Guarde orçamento, fotos e a descrição do que foi executado, e combine como comunicar uma eventual recorrência dos sinais. A presença de uma localidade no guia do site não confirma agenda nem atendimento imediato.
+Mancha no teto sempre indica telha quebrada?
+Não. A origem precisa ser investigada e pode envolver encontros com paredes, drenagem, tubulações ou condensação. A posição da mancha no forro, sozinha, não é a localização exata da falha.
+É possível fazer o orçamento só por foto?
+Fotos ajudam na triagem e no histórico. A definição final pode depender de visita, medidas e avaliação do acesso ao telhado.
+Posso subir ao telhado para verificar antes da visita?
+Não suba ao telhado para preparar o pedido. Envie registros feitos do chão ou de áreas seguras e deixe o acesso para a equipe com planejamento adequado.
+Manutenção inclui calhas e rufos?
+Pode incluir, conforme a vistoria: telhas, fixações, arremates e drenagem fazem parte do mesmo caminho da água. A proposta deve dizer o que está incluído e o que é item separado.
+Qual é o preço da manutenção de telhado?
+O orçamento é feito após a avaliação, porque depende das medidas, do material, do acesso e do que precisa ser reparado. Valores, prazos e garantia são informados por escrito na proposta.
+Fontes: https://www.building.govt.nz/getting-started/smarter-homes-guides/air-quality-moisture-and-ventilation/controlling-moisture-and-damp, https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadoras/normas-regulamentadoras-vigentes/norma-regulamentadora-no-35-nr-35
+
+### Exaustor eólico em Curitiba: como funciona e quando é indicado
+O exaustor eólico auxilia a renovação do ar usando a movimentação do vento, mas depende das entradas de ar e do dimensionamento. Entenda a indicação e o que avaliar.
+O que o exaustor eólico faz
+Exaustores eólicos utilizam a movimentação do ar para auxiliar a renovação do ambiente: o vento gira o conjunto de aletas instalado na cobertura e favorece a saída do ar interno pela parte alta do telhado. É uma solução de ventilação, não de refrigeração — ele não equivale a ar-condicionado nem permite prometer temperatura fixa. Em Curitiba, ele costuma ser estudado para galpões, comércios, cozinhas e ambientes que acumulam calor ou umidade sob a cobertura.
+Entrada e saída de ar precisam funcionar juntas
+O exaustor faz parte de um caminho de circulação do ar. Se as entradas de ar são insuficientes ou estão bloqueadas, a saída pela cobertura também fica limitada. A avaliação deve esclarecer se o objetivo é ventilar o ambiente ocupado ou o espaço sob a cobertura, porque são problemas diferentes e pedem montagens diferentes. Portas, janelas, venezianas e outras aberturas existentes entram nessa conta.
+Dimensionamento não é só metragem
+A seleção não deve se basear apenas no número de metros quadrados, sem considerar como o ar entra e sai. Informe área, pé-direito, ocupação e presença de fontes de calor ou umidade, além dos horários de uso do ambiente. O desempenho depende do vento, das entradas de ar e do dimensionamento do conjunto — por isso, quantidade e tamanho dos exaustores são definidos na avaliação, e não por uma regra única para todo imóvel.
+Instalação na cobertura: fixação e vedação
+Fixação, posição e vedação na cobertura precisam ser avaliadas antes da instalação. O corte e o arremate no telhado devem ser compatíveis com o tipo de telha — metálica, cerâmica ou fibrocimento — para não criar um novo ponto de entrada de água. Verifique também as condições de segurança para a instalação e como fica a manutenção futura do equipamento, incluindo o acesso ao telhado.
+Exaustão, manta térmica e conforto
+Exaustão e isolamento têm funções diferentes e podem ser estudados em conjunto: o exaustor trata da circulação do ar, enquanto a manta térmica atua sobre o calor que atravessa a cobertura. Combinar os dois pode fazer sentido em ambientes quentes, mas a montagem precisa ser compatibilizada na avaliação. Nenhum dos dois, isoladamente, garante uma redução fixa de temperatura para todo imóvel.
+Como pedir a avaliação da Acquatec
+Descreva pelo WhatsApp (41) 99163-5740 o uso do ambiente, os horários de ocupação, as entradas de ar existentes e os sinais de calor ou umidade. A Acquatec, no Bairro Fanny, em Curitiba, avalia a indicação do exaustor eólico junto com a cobertura e informa atendimento, visita, preços, prazos e garantia na proposta. Não suba ao telhado para medir ou fotografar por conta própria; registros feitos de áreas seguras já ajudam na triagem.
+Exaustor eólico substitui o ar-condicionado?
+Não. Ele auxilia a renovação do ar usando a movimentação do vento, mas não é um equipamento de refrigeração com temperatura controlada.
+Funciona em qualquer ambiente fechado?
+É preciso avaliar entradas de ar, o percurso da circulação e as condições do local. Não se deve dimensionar apenas pelo tamanho do equipamento ou pela metragem.
+Exaustão e manta térmica podem ser combinadas?
+Podem ser avaliadas em conjunto: uma trata da circulação do ar e a outra do comportamento térmico da cobertura. A montagem deve ser compatibilizada.
+A instalação pode causar vazamento?
+Fixação, posição e vedação na cobertura precisam ser avaliadas e executadas de forma compatível com o tipo de telha, justamente para não criar ponto de entrada de água. O escopo deve vir descrito na proposta.
+Qual é o preço do exaustor eólico instalado?
+O orçamento é feito após a avaliação, porque depende do dimensionamento, do tipo de cobertura e do acesso. Valores, prazos e garantia são informados por escrito na proposta.
+Fontes: https://www.building.govt.nz/getting-started/smarter-homes-guides/air-quality-moisture-and-ventilation/passive-ventilation, https://www.yourhome.gov.au/passive-design/passive-cooling
 ## Inventário metropolitano
 
 ### Curitiba
@@ -1499,6 +1553,8 @@ Fonte municipal: https://www.fazendariogrande.pr.gov.br/wp-content/uploads/2014/
 - [Captação de água da chuva em Curitiba: como funciona e o que avaliar | Acquatec](https://www.acquateccalhas.com.br/blog/captacao-de-agua-da-chuva-como-funciona)
 - [Manta térmica no telhado em Curitiba: o que ela faz e o que não faz | Acquatec](https://www.acquateccalhas.com.br/blog/manta-termica-telhado-curitiba-o-que-faz)
 - [Telhado metálico em Curitiba: telha simples ou termoacústica? | Acquatec](https://www.acquateccalhas.com.br/blog/telhado-metalico-curitiba-simples-ou-termoacustica)
+- [Manutenção de telhados em Curitiba: sinais que pedem avaliação | Acquatec](https://www.acquateccalhas.com.br/blog/manutencao-de-telhados-curitiba-sinais-e-avaliacao)
+- [Exaustor eólico em Curitiba: como funciona e quando é indicado | Acquatec](https://www.acquateccalhas.com.br/blog/exaustor-eolico-curitiba-como-funciona)
 - [Calhas, Telhados e Manta Térmica em Curitiba | Acquatec](https://www.acquateccalhas.com.br/cidades/curitiba)
 - [Calhas, Telhados e Manta Térmica em Adrianópolis | Acquatec](https://www.acquateccalhas.com.br/cidades/adrianopolis)
 - [Calhas, Telhados e Manta Térmica em Agudos do Sul | Acquatec](https://www.acquateccalhas.com.br/cidades/agudos-do-sul)
