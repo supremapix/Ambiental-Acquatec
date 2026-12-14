@@ -1779,5 +1779,173 @@ export const BLOG_ARTICLES = [
     }
   ],
   "title": "Exaustor eólico em Curitiba: como funciona e quando é indicado"
+},
+{
+  "cover": "/assets/blog/capa-reforma-completa-de-telhado.svg",
+  "description": "Reforma completa de cobertura não significa trocar tudo. Veja como mapear o que fica, compatibilizar calhas e rufos, combinar logística e comparar propostas em Curitiba.",
+  "faqs": [
+    {
+      "answer": "Não necessariamente. A extensão deve decorrer da avaliação e ficar expressa na proposta, separando o que será preservado do que será substituído.",
+      "question": "Reforma completa de telhado significa trocar tudo?"
+    },
+    {
+      "answer": "Depende do escopo e das etapas. Informe na avaliação se o imóvel continuará ocupado, para que proteção dos ambientes, circulação e ordem da obra sejam combinadas antes.",
+      "question": "Dá para morar na casa durante a reforma do telhado?"
+    },
+    {
+      "answer": "Sim, manta térmica, iluminação natural e ventilação podem ser avaliadas no mesmo planejamento. A escolha depende da cobertura e do uso do ambiente.",
+      "question": "É possível melhorar o conforto junto com a reforma?"
+    },
+    {
+      "answer": "Uma estimativa inicial não substitui a avaliação de acesso, etapas, material e clima. Confirme as condições do cronograma na proposta escrita.",
+      "question": "O prazo da reforma pode ser definido sem vistoria?"
+    },
+    {
+      "answer": "O orçamento é feito após a avaliação, porque depende das medidas, do material, do acesso e do estado da cobertura. Valores, prazos e garantia são informados por escrito na proposta.",
+      "question": "Qual é o preço de uma reforma completa de telhado em Curitiba?"
+    }
+  ],
+  "publishedDate": "2026-12-14",
+  "relatedGuides": [
+    {
+      "label": "Troca de telhado em Curitiba: quando reparar ou substituir",
+      "slug": "troca-de-telhado-reparo-ou-substituicao"
+    },
+    {
+      "label": "Construção de telhado: como planejar a instalação em Curitiba",
+      "slug": "planejar-construcao-telhado"
+    },
+    {
+      "label": "Telhados em condomínios: guia para síndicos em Curitiba e região",
+      "slug": "telhados-para-condominios"
+    }
+  ],
+  "sections": [
+    {
+      "text": "Uma reforma completa de cobertura reúne diagnóstico, definição de materiais, planejamento da execução e revisão dos pontos que precisam funcionar em conjunto. Isso não significa substituir cada peça: telhas, apoios, calhas e rufos em bom estado podem permanecer, desde que a avaliação confirme. Em Curitiba, onde a chuva aparece ao longo de todo o ano, o ponto de partida é entender por onde a água entra, onde ela escoa e quais sinais já aparecem dentro do imóvel, como manchas no forro, goteiras e telhas deslocadas.",
+      "title": "Reforma completa é planejamento, não troca de tudo"
+    },
+    {
+      "text": "Separe o que apresenta defeito do que pode continuar. Peça que a proposta identifique telhas, apoios, calhas, rufos e demais elementos envolvidos, item a item, com o que está incluído e o que é item separado. Quando houver dúvida sobre capacidade ou estabilidade da estrutura, solicite avaliação por profissional habilitado antes da intervenção. Esse mapa evita dois erros comuns: pagar pela troca de peças boas e, no extremo oposto, montar cobertura nova sobre base comprometida, o que tende a encurtar a vida do serviço.",
+      "title": "Mapeie o que será preservado e o que sai"
+    },
+    {
+      "text": "Manta térmica, iluminação natural e ventilação podem ser analisadas durante a reforma, porque a cobertura já estará aberta e com acesso montado. Isso não significa que todos os itens sejam necessários para o seu caso. Compare alternativas para o problema relatado, confirme interferências entre os sistemas antes de contratar e registre na proposta o que foi escolhido e o que ficou de fora. Assim, uma melhoria de conforto não vira surpresa de escopo no meio da obra.",
+      "title": "Aproveite a obra para compatibilizar melhorias"
+    },
+    {
+      "text": "Telhado reformado com calha obstruída ou rufo mal arrematado continua vazando pelo encontro com a parede. Por isso, a reforma deve revisar o caminho completo da água: cobertura, rufos e pingadeiras, calhas e condutores. Peça que a proposta diga como ficam esses pontos e como será feito o teste de escoamento ao final. Em condomínios e coberturas maiores, esse cuidado vale ainda mais, porque um único ponto de transbordamento pode afetar várias unidades.",
+      "title": "Calhas, rufos e arremates fazem parte da reforma"
+    },
+    {
+      "text": "Defina áreas de circulação, proteção dos ambientes, etapas da obra, retirada de resíduos e condições para interrupção por clima. Informe se o imóvel continuará ocupado durante a reforma, porque isso muda a proteção interna e a ordem das etapas. Mudanças de escopo devem ser registradas antes da execução, não depois. Ao final, conserve especificações, registros fotográficos e orientações de manutenção: esse histórico facilita qualquer avaliação futura e a comparação com propostas seguintes.",
+      "title": "Logística, imóvel ocupado e clima"
+    },
+    {
+      "text": "Compare propostas com os mesmos itens e exclusões, e desconfie de orçamento fechado sem vistoria: acesso, medidas, material e estado da estrutura mudam o escopo. O orçamento da Acquatec é feito após a avaliação, e valores, prazos e garantia são informados por escrito na proposta. Para pedir a avaliação pelo WhatsApp (41) 99163-5740, envie fotos feitas do chão ou de áreas seguras, o tipo de telha, os cômodos afetados e se o imóvel seguirá ocupado. Não suba ao telhado para preparar o pedido.",
+      "title": "Como comparar propostas e pedir a avaliação"
+    }
+  ],
+  "serviceIds": [
+    "reformas",
+    "manutencao",
+    "calhas"
+  ],
+  "slug": "reforma-completa-de-telhado-curitiba-como-planejar",
+  "sources": [
+    {
+      "label": "Ministério do Trabalho e Emprego: NR-35, trabalho em altura",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadoras/normas-regulamentadoras-vigentes/norma-regulamentadora-no-35-nr-35"
+    },
+    {
+      "label": "Brasilit: boas práticas de instalação de telhas",
+      "url": "https://cloud.mkt.brasilit.com.br/boas-praticas-brasilit"
+    }
+  ],
+  "title": "Reforma completa de telhado em Curitiba: como planejar sem trocar o que ainda serve"
+},
+{
+  "cover": "/assets/blog/capa-iluminacao-solar-telhado.svg",
+  "description": "Iluminação solar na cobertura é luz natural por elementos translúcidos, não painel fotovoltaico. Veja onde a luz faz falta, o equilíbrio com calor e como pedir avaliação.",
+  "faqs": [
+    {
+      "answer": "Neste serviço, não. O objetivo é a entrada de luz natural pela cobertura com elementos translúcidos; geração fotovoltaica é outro sistema.",
+      "question": "Iluminação solar pelo telhado gera eletricidade?"
+    },
+    {
+      "answer": "Não necessariamente. O projeto deve equilibrar luminosidade, calor, reflexos e distribuição da luz no ambiente.",
+      "question": "Quanto mais telha translúcida, melhor?"
+    },
+    {
+      "answer": "Aberturas na cobertura podem influenciar ganho de calor e ofuscamento. Material, área e posição são avaliados em conjunto, e a manta térmica pode entrar no planejamento.",
+      "question": "Telha translúcida esquenta o ambiente?"
+    },
+    {
+      "answer": "Sim, desde que a compatibilização preserve as áreas de entrada de luz e seja definida antes da montagem.",
+      "question": "É possível combinar iluminação natural com manta térmica?"
+    },
+    {
+      "answer": "O orçamento é feito após a avaliação, porque depende das medidas, do material, do acesso e da cobertura existente. Valores, prazos e garantia são informados por escrito na proposta.",
+      "question": "Qual é o preço da iluminação solar no telhado?"
+    }
+  ],
+  "publishedDate": "2026-12-14",
+  "relatedGuides": [
+    {
+      "label": "Iluminação natural pelo telhado: claridade com conforto",
+      "slug": "iluminacao-natural-telhado-conforto"
+    },
+    {
+      "label": "Telhado quente: manta térmica, ventilação ou reforma?",
+      "slug": "como-melhorar-conforto-termico-telhado"
+    },
+    {
+      "label": "Manta térmica ou manta asfáltica: qual é a diferença?",
+      "slug": "manta-termica-ou-manta-asfaltica"
+    }
+  ],
+  "sections": [
+    {
+      "text": "Iluminação solar, neste serviço, significa aproveitar a luz natural pela cobertura com elementos translúcidos, como telhas translúcidas. Não se trata de geração de energia por painéis fotovoltaicos: o objetivo é clarear ambientes que ficam escuros durante o dia, reduzindo a necessidade de luz artificial nos horários de sol. Essa distinção importa na hora de pedir orçamento, porque são sistemas diferentes, com materiais, instalação e manutenção próprios.",
+      "title": "Iluminação solar não é geração de energia"
+    },
+    {
+      "text": "Informe quais áreas ficam escuras durante o dia e para que são usadas: trabalho, leitura, circulação ou armazenamento pedem distribuições diferentes de luz. A posição das aberturas precisa ser pensada para a distribuição da claridade, não só para a quantidade. Observe os horários de sol direto e possíveis reflexos nas atividades do ambiente, e fotografe o local em horários diferentes, de um ponto seguro, para ajudar a triagem. Informe também o tipo de telha atual e se há forro.",
+      "title": "Defina onde a luz faz falta"
+    },
+    {
+      "text": "Aberturas na cobertura também podem influenciar ganho de calor e ofuscamento. Material, área e posição devem ser avaliados em conjunto: mais superfície translúcida não é automaticamente melhor para todo espaço. Em Curitiba, com dias nublados frequentes e sol forte em outras épocas, o equilíbrio entre luz difusa e calor direto decide se o ambiente fica agradável ou desconfortável. Se o calor já é um problema, a compatibilização com manta térmica deve entrar no mesmo planejamento.",
+      "title": "Equilibre claridade, calor e ofuscamento"
+    },
+    {
+      "text": "Peça a especificação do produto, os detalhes de apoio, fixação e arremates, e confirme o tratamento dos encontros com o restante da cobertura. É nesses encontros que a água encontra caminho quando a instalação é improvisada. O acesso seguro para conservação também precisa ser pensado: uma telha translúcida não deve ser considerada superfície segura para caminhar, e quem faz manutenção no telhado precisa saber onde pode pisar.",
+      "title": "Compatibilize com as telhas existentes"
+    },
+    {
+      "text": "É possível combinar iluminação natural com manta térmica, desde que a compatibilização preserve as áreas previstas para entrada de luz e a continuidade adequada das demais soluções. Isso deve ser definido antes da montagem, não adaptado depois. Quem já vai reformar a cobertura pode avaliar os dois itens na mesma obra, com acesso único e escopo registrado na proposta, separando o que é iluminação, o que é isolamento e o que é reparo.",
+      "title": "Combinando com manta térmica e reforma"
+    },
+    {
+      "text": "Para pedir a avaliação da Acquatec pelo WhatsApp (41) 99163-5740, envie fotos do ambiente em horários diferentes, indique onde há trabalho, leitura ou equipamentos, o tipo de telha e se existe forro. Fotos ajudam na triagem, mas a definição final pode depender de visita e medidas. O orçamento é feito após a avaliação, com valores, prazos e garantia informados por escrito na proposta. Não suba ao telhado para preparar o pedido.",
+      "title": "Como pedir a avaliação em Curitiba"
+    }
+  ],
+  "serviceIds": [
+    "solar",
+    "manta-termica",
+    "reformas"
+  ],
+  "slug": "iluminacao-solar-telhado-curitiba-telha-translucida",
+  "sources": [
+    {
+      "label": "YourHome, Governo da Austrália: iluminação pela cobertura (em inglês)",
+      "url": "https://www.yourhome.gov.au/passive-design/skylights"
+    },
+    {
+      "label": "Brasilit: boas práticas de instalação de telhas",
+      "url": "https://cloud.mkt.brasilit.com.br/boas-praticas-brasilit"
+    }
+  ],
+  "title": "Iluminação solar pelo telhado em Curitiba: telha translúcida sem confundir com energia solar"
 }
 ];
