@@ -1947,5 +1947,171 @@ export const BLOG_ARTICLES = [
     }
   ],
   "title": "Iluminação solar pelo telhado em Curitiba: telha translúcida sem confundir com energia solar"
+},
+{
+  "cover": "/assets/blog/capa-calhas-para-condominios.svg",
+  "description": "Em condomínio, calha entupida vira infiltração em várias unidades. Veja o que a manutenção programada verifica, como montar o plano com o síndico e como pedir a avaliação da Acquatec.",
+  "faqs": [
+    {
+      "answer": "É o formato mais indicado, porque a mesma calha atende várias unidades: a verificação combinada com antecedência reduz transbordos e infiltrações que viram reclamações simultâneas ao síndico.",
+      "question": "Condomínio precisa de manutenção programada de calhas?"
+    },
+    {
+      "answer": "Depende do entorno e do que a primeira avaliação encontrar. Condomínios com muitas árvores por perto costumam precisar de intervalos menores; a frequência é definida pela condição real da cobertura.",
+      "question": "De quanto em quanto tempo verificar as calhas do prédio?"
+    },
+    {
+      "answer": "Sim. O registro para o síndico separa o que pede limpeza, o que pede reparo em emendas, suportes ou rufos e o que pode ser acompanhado na próxima visita.",
+      "question": "A avaliação separa limpeza de reparo?"
+    },
+    {
+      "answer": "Sim, trabalho em altura segue a NR-35. Na avaliação são combinados acesso, isolamento das áreas e aviso aos moradores.",
+      "question": "O serviço em telhado de prédio segue alguma norma de segurança?"
+    },
+    {
+      "answer": "O orçamento é feito após a avaliação, porque depende das medidas, do número de blocos, do acesso e do estado da cobertura. Valores, prazos e garantia são informados por escrito na proposta.",
+      "question": "Qual é o preço da manutenção de calhas para condomínios em Curitiba?"
+    }
+  ],
+  "publishedDate": "2026-12-16",
+  "relatedGuides": [
+    {
+      "label": "Telhados em condomínios: guia para síndicos em Curitiba e região",
+      "slug": "telhados-para-condominios"
+    },
+    {
+      "label": "Calha transbordando: causas e avaliação em Curitiba",
+      "slug": "calha-transbordando-causas-e-avaliacao"
+    },
+    {
+      "label": "Checklist de avaliação e manutenção de telhado em Curitiba",
+      "slug": "checklist-avaliacao-e-manutencao-telhado"
+    }
+  ],
+  "sections": [
+    {
+      "text": "Numa casa, uma calha entupida costuma aparecer como transbordo num ponto só. Num condomínio em Curitiba, a mesma calha atende várias unidades, áreas comuns e garagens: quando transborda, a água pode marcar fachadas, infiltrar em mais de um apartamento e gerar reclamações simultâneas ao síndico. Por isso, em prédios e condomínios horizontais, calhas e condutores funcionam melhor com manutenção programada — verificações combinadas com antecedência, e não só chamadas depois que a mancha já apareceu no teto de alguém.",
+      "title": "Por que condomínio não pode tratar calha como emergência"
+    },
+    {
+      "text": "A avaliação percorre o caminho completo da água: captação nas calhas, queda nos condutores e saída no nível do solo. São verificados acúmulo de folhas e sujeira, pontos de transbordo, estado de emendas e suportes, rufos nos encontros com paredes e platibandas e sinais de infiltração nas unidades do último pavimento e nas áreas comuns. Cada ponto encontrado deve ser registrado para o síndico, separando o que pede limpeza, o que pede reparo e o que pode ser acompanhado na próxima visita programada.",
+      "title": "O que a manutenção programada verifica"
+    },
+    {
+      "text": "Não existe um intervalo único que sirva para todos os condomínios: prédios cercados por árvores perdem calha para folhas muito mais rápido do que prédios em área aberta. O ponto de partida é verificar após períodos de chuva intensa e antes da estação mais chuvosa, ajustando a frequência ao que a primeira avaliação encontrar. Se a calha enche de folhas em poucos meses, o plano precisa ser mais curto; se permanece limpa, o intervalo pode ser maior. Quem define o plano é a condição real da cobertura, não um calendário genérico.",
+      "title": "Com que frequência verificar as calhas do condomínio"
+    },
+    {
+      "text": "Trabalho em telhado de condomínio envolve acesso a áreas comuns, circulação de moradores e, em muitos casos, aprovação em assembleia ou pelo conselho. Ajuda reunir antes: histórico de infiltrações e unidades afetadas, fotos dos pontos de transbordo, acesso ao telhado e às casas de máquinas e a definição de quem acompanha a visita. Com a avaliação em mãos, a proposta escrita deve descrever o escopo por bloco ou torre, o que está incluído e o que é item separado, para a decisão ser tomada com base em documento, e não em promessa verbal.",
+      "title": "Como o síndico organiza a aprovação e o acesso"
+    },
+    {
+      "text": "Serviço em calha de prédio é trabalho em altura e segue a NR-35: acesso planejado, equipamentos de proteção e profissionais preparados para a atividade. O condomínio pode e deve perguntar como o acesso será feito, quais áreas serão isoladas durante o serviço e como moradores serão avisados. Essa conversa faz parte da avaliação, não é detalhe burocrático: ela protege moradores, funcionários do condomínio e a equipe que sobe ao telhado.",
+      "title": "Segurança em trabalho em altura no condomínio"
+    },
+    {
+      "text": "A Acquatec Calhas e Telhados atende em Curitiba a partir do Bairro Fanny e realiza avaliação de calhas, rufos e telhados para definir o que o condomínio precisa. Para pedir, o síndico ou a administradora pode chamar no WhatsApp (41) 99163-5740 informando o bairro do condomínio, o número de blocos ou torres e os sinais já observados, como transbordos e infiltrações. O orçamento é feito após a avaliação, porque depende das medidas, do acesso e do estado da cobertura; valores, prazos e garantia são informados por escrito na proposta.",
+      "title": "Como pedir a avaliação da Acquatec para o condomínio"
+    }
+  ],
+  "serviceIds": [
+    "calhas",
+    "manutencao"
+  ],
+  "slug": "calhas-para-condominios-curitiba-manutencao-programada",
+  "sources": [
+    {
+      "label": "Ministério do Trabalho e Emprego: NR-35, trabalho em altura",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadoras/normas-regulamentadoras-vigentes/norma-regulamentadora-no-35-nr-35"
+    },
+    {
+      "label": "Brasilit: boas práticas de instalação de telhas",
+      "url": "https://cloud.mkt.brasilit.com.br/boas-praticas-brasilit"
+    }
+  ],
+  "title": "Calhas para condomínios em Curitiba: manutenção programada para síndicos"
+},
+{
+  "cover": "/assets/blog/capa-goteira-no-telhado.svg",
+  "description": "A mancha no forro nem sempre fica embaixo do ponto por onde a água entra. Veja como a origem da goteira é investigada, os suspeitos mais comuns e quando pedir a avaliação da Acquatec.",
+  "faqs": [
+    {
+      "answer": "Nem sempre. A água pode escorrer pela estrutura e pelo forro antes de pingar, por isso a avaliação compara o ponto interno com o trecho de cobertura acima e ao redor dele.",
+      "question": "A mancha no forro fica exatamente embaixo da entrada da água?"
+    },
+    {
+      "answer": "Telhas quebradas ou deslocadas, encontros e rufos comprometidos, calhas entupidas ou transbordando e fixações envelhecidas. Condensação também pode molhar o forro sem ser infiltração.",
+      "question": "Quais são as causas mais comuns de goteira no telhado?"
+    },
+    {
+      "answer": "Raramente de forma definitiva. Selante sobre a causa não corrige o caminho da água e tende a abrir de novo com sol e chuva; o reparo correto atua na peça ou no escoamento que originou a entrada.",
+      "question": "Passar selante resolve a goteira?"
+    },
+    {
+      "answer": "Não é recomendado sem preparo para trabalho em altura, que segue a NR-35. Reúna fotos do forro e anote quando a goteira aparece; a investigação da cobertura fica para a avaliação.",
+      "question": "Posso subir no telhado para procurar a goteira?"
+    },
+    {
+      "answer": "O orçamento é feito após a avaliação, porque depende da origem confirmada, do acesso e do estado da cobertura. Valores, prazos e garantia são informados por escrito na proposta.",
+      "question": "Qual é o preço para consertar uma goteira em Curitiba?"
+    }
+  ],
+  "publishedDate": "2026-12-16",
+  "relatedGuides": [
+    {
+      "label": "Condensação ou infiltração no telhado: como diferenciar em Curitiba",
+      "slug": "condensacao-ou-infiltracao-no-telhado"
+    },
+    {
+      "label": "Vai fazer uma cobertura? Siga o caminho da água em Curitiba",
+      "slug": "vai-fazer-uma-cobertura-caminho-da-agua"
+    },
+    {
+      "label": "Checklist de avaliação e manutenção de telhado em Curitiba",
+      "slug": "checklist-avaliacao-e-manutencao-telhado"
+    }
+  ],
+  "sections": [
+    {
+      "text": "A mancha no forro e o pingo no meio do cômodo mostram onde a água chegou, não necessariamente onde ela entrou. Depois de passar pela cobertura, a água pode escorrer por caibros, terças e pelo próprio forro até encontrar um ponto baixo para pingar. Por isso, reparar só o ponto da mancha — trocar a telha bem acima dela ou passar selante no local — costuma resolver por pouco tempo. Identificar a origem é comparar o ponto interno com o que está acima e ao redor dele no telhado.",
+      "title": "A goteira aparece num lugar, mas a água pode entrar por outro"
+    },
+    {
+      "text": "Na prática, as origens mais frequentes em Curitiba são telhas quebradas, trincadas ou deslocadas pelo vento; encontros mal protegidos, onde entram rufos e pingadeiras junto a paredes, chaminés e platibandas; calhas entupidas ou transbordando, que devolvem a água para a borda da cobertura; e fixações e emendas envelhecidas. Condensação também pode molhar o forro sem ser infiltração, principalmente em dias frios, e pede uma leitura diferente. Cada suspeito deixa um rastro próprio, e é esse rastro que a avaliação segue.",
+      "title": "Os suspeitos mais comuns da goteira"
+    },
+    {
+      "text": "Sem subir na cobertura, já dá para reunir pistas úteis: a goteira aparece só com chuva forte ou com qualquer chuva? Pinga sempre no mesmo ponto ou muda conforme o vento? Há manchas antigas além da atual? Apareceu depois de uma ventania ou de algum serviço no telhado? Fotos do forro e do ponto do pingo, com a data da chuva, ajudam a avaliação a relacionar o sinal interno com o trecho de cobertura acima. Subir no telhado por conta própria, sem preparo para trabalho em altura, não é parte dessa investigação.",
+      "title": "O que observar antes da visita (sem subir no telhado)"
+    },
+    {
+      "text": "A avaliação cruza o ponto interno com a cobertura: confere as telhas do trecho correspondente e do entorno, os encontros e rufos, o estado das calhas e dos condutores e os sinais de umidade antiga e recente. Quando o ponto exato não se confirma de imediato, o correto é dizer isso e propor o acompanhamento ou a abertura pontual combinada, em vez de vender um reparo genérico para o telhado inteiro. O resultado deve indicar a origem provável, o reparo proposto e o que fica fora do escopo, tudo por escrito.",
+      "title": "Como a avaliação identifica a origem"
+    },
+    {
+      "text": "Selante sobre telha trincada, encontro aberto ou calha transbordando trata o sintoma visível, não o caminho da água. Com sol, chuva e dilatação da cobertura, a vedação improvisada tende a abrir de novo, e a água volta pelo mesmo caminho — às vezes aparecendo em outro ponto do forro e confundindo ainda mais o diagnóstico. Quando a origem é uma peça deslocada, um rufo comprometido ou uma calha sem queda, o reparo é corrigir essa peça ou esse escoamento; vedação tem seu lugar, como complemento, não como substituto da correção.",
+      "title": "Por que selante sozinho raramente resolve goteira"
+    },
+    {
+      "text": "A Acquatec Calhas e Telhados atende em Curitiba a partir do Bairro Fanny. Para pedir, chame no WhatsApp (41) 99163-5740 contando onde a goteira aparece, desde quando e se ela surge com qualquer chuva ou só nas mais fortes; se tiver, envie as fotos do forro. O orçamento é feito após a avaliação, porque depende da origem confirmada, do acesso e do estado da cobertura; valores, prazos e garantia são informados por escrito na proposta.",
+      "title": "Como pedir a avaliação da Acquatec"
+    }
+  ],
+  "serviceIds": [
+    "manutencao",
+    "rufos"
+  ],
+  "slug": "goteira-no-telhado-curitiba-como-identificar-origem",
+  "sources": [
+    {
+      "label": "Ministério do Trabalho e Emprego: NR-35, trabalho em altura",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadoras/normas-regulamentadoras-vigentes/norma-regulamentadora-no-35-nr-35"
+    },
+    {
+      "label": "Brasilit: boas práticas de instalação de telhas",
+      "url": "https://cloud.mkt.brasilit.com.br/boas-praticas-brasilit"
+    }
+  ],
+  "title": "Goteira no telhado em Curitiba: como identificar a origem antes de reparar"
 }
 ];
