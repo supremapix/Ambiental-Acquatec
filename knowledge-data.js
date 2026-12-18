@@ -2113,5 +2113,171 @@ export const BLOG_ARTICLES = [
     }
   ],
   "title": "Goteira no telhado em Curitiba: como identificar a origem antes de reparar"
+},
+{
+  "cover": "/assets/blog/capa-troca-de-calhas.svg",
+  "description": "Nem toda calha com problema pede troca, mas insistir no reparo de uma calha no fim da vida útil custa mais caro. Veja os sinais de substituição, o que a avaliação compara e como pedir o orçamento da Acquatec.",
+  "faqs": [
+    {
+      "answer": "Não. Ferrugem localizada num trecho pode ser tratada ou resolvida com a troca só daquele trecho. A substituição do sistema é indicada quando a corrosão aparece em vários pontos ao mesmo tempo, mostrando desgaste do conjunto.",
+      "question": "Toda calha com ferrugem precisa ser trocada?"
+    },
+    {
+      "answer": "Vale quando o desgaste está concentrado naquele lado e o restante está íntegro. A avaliação registra trecho a trecho justamente para separar o que fica do que precisa ser substituído.",
+      "question": "Vale a pena trocar só um lado da calha?"
+    },
+    {
+      "answer": "Resolve quando a causa é desgaste ou queda perdida. Se a calha é subdimensionada para a área do telhado, a troca precisa corrigir também a medida e a queda; a avaliação verifica isso antes de indicar o serviço.",
+      "question": "Trocar a calha resolve transbordo?"
+    },
+    {
+      "answer": "Não é recomendado sem preparo para trabalho em altura, que segue a NR-35. Fotos do nível do solo e dos sinais internos já ajudam; a inspeção da cobertura fica para a avaliação.",
+      "question": "Posso avaliar a calha subindo no telhado?"
+    },
+    {
+      "answer": "O orçamento é feito após a avaliação, porque depende das medidas, do material escolhido, do acesso e do estado da cobertura. Valores, prazos e garantia são informados por escrito na proposta.",
+      "question": "Qual é o preço da troca de calhas em Curitiba?"
+    }
+  ],
+  "publishedDate": "2026-12-18",
+  "relatedGuides": [
+    {
+      "label": "Calha transbordando: causas e avaliação em Curitiba",
+      "slug": "calha-transbordando-causas-e-avaliacao"
+    },
+    {
+      "label": "Checklist de avaliação e manutenção de telhado em Curitiba",
+      "slug": "checklist-avaliacao-e-manutencao-telhado"
+    },
+    {
+      "label": "Troca de telhado: reparo ou substituição em Curitiba",
+      "slug": "troca-de-telhado-reparo-ou-substituicao"
+    }
+  ],
+  "sections": [
+    {
+      "text": "Calha com um ponto de vazamento, uma emenda aberta ou um suporte solto costuma ter reparo simples e vale a pena consertar. O problema é quando o reparo vira rotina: a cada chuva forte aparece um vazamento novo, num trecho diferente. Nesse ponto, a pergunta deixa de ser quanto custa o próximo conserto e passa a ser quanto já foi gasto somando todos eles — e quanto a água que escapou já danificou de parede, forro e pintura. Em Curitiba, onde a chuva é frequente o ano inteiro, uma calha no fim da vida útil não dá trégua: ela falha justamente nos dias de maior volume de água.",
+      "title": "Reparar ou trocar: a pergunta certa antes do orçamento"
+    },
+    {
+      "text": "Alguns sinais indicam desgaste do conjunto, e não de uma peça só: ferrugem ou corrosão aparecendo em vários trechos ao mesmo tempo; emendas que voltam a abrir pouco depois de vedadas; calha empenada ou com a queda invertida, acumulando água parada; suportes cedendo em sequência, deixando o perfil torto; e manchas recorrentes na fachada e no beiral mesmo após limpezas recentes. Um sinal isolado pode ser reparo. Três ou quatro juntos, em trechos diferentes, normalmente apontam substituição do trecho ou do sistema inteiro.",
+      "title": "Sinais de que a calha chegou ao fim da vida útil"
+    },
+    {
+      "text": "A avaliação séria não condena a calha inteira por um trecho ruim. Ela percorre todo o caminho da água — captação, queda dos condutores e saída no solo — e registra trecho a trecho: onde o material ainda está íntegro, onde o reparo resolve e onde a substituição é o caminho honesto. Também entram na conta o dimensionamento: calha subdimensionada para a área de telhado transborda mesmo nova, e trocar pelo mesmo perfil sem corrigir a medida repete o problema. O resultado deve separar com clareza o que fica, o que é reparado e o que é substituído, para a decisão ser tomada com base no documento.",
+      "title": "O que a avaliação compara antes de indicar a troca"
+    },
+    {
+      "text": "Nem sempre é preciso trocar tudo. Quando o desgaste está concentrado num lado da casa — o lado que recebe mais sol ou mais folhas, por exemplo — a substituição daquele trecho, com emendas bem feitas na transição para o trecho bom, resolve por anos. Já quando o material é o mesmo, tem a mesma idade e mostra o mesmo desgaste em todos os lados, a troca parcial vira uma sequência de trocas parciais. Nesses casos, substituir o sistema de uma vez, com queda e suportes refeitos, costuma sair mais em conta do que pagar várias visitas ao longo de dois ou três anos.",
+      "title": "Troca parcial ou do sistema inteiro?"
+    },
+    {
+      "text": "A escolha entre alumínio e galvanizada — tema que já detalhamos em outro artigo deste blog — influencia a durabilidade da troca: o alumínio não enferruja e costuma durar mais em áreas úmidas, enquanto a galvanizada tem custo inicial menor e pede atenção maior à corrosão com o passar dos anos. Mais importante que o material é o conjunto: perfil dimensionado para a área de cobertura, queda correta em direção aos condutores, suportes na quantidade certa e emendas vedadas. Calha boa instalada sem queda volta a transbordar; calha simples, bem dimensionada e bem instalada, trabalha por muitos anos.",
+      "title": "Material da calha nova: o que muda na prática"
+    },
+    {
+      "text": "A Acquatec Calhas e Telhados atende em Curitiba a partir do Bairro Fanny e realiza avaliação de calhas, rufos e telhados para definir entre reparo e substituição. Para pedir, chame no WhatsApp (41) 99163-5740 informando o bairro, se a casa é térrea ou sobrado e os sinais já observados, como vazamentos recorrentes, ferrugem ou transbordos. Se tiver fotos dos trechos com problema, envie junto. O orçamento é feito após a avaliação, porque depende das medidas, do acesso e do estado real da cobertura; valores, prazos e garantia são informados por escrito na proposta.",
+      "title": "Como pedir a avaliação da Acquatec"
+    }
+  ],
+  "serviceIds": [
+    "calhas",
+    "manutencao"
+  ],
+  "slug": "troca-de-calhas-curitiba-quando-substituir",
+  "sources": [
+    {
+      "label": "Ministério do Trabalho e Emprego: NR-35, trabalho em altura",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadoras/normas-regulamentadoras-vigentes/norma-regulamentadora-no-35-nr-35"
+    },
+    {
+      "label": "Brasilit: boas práticas de instalação de telhas",
+      "url": "https://cloud.mkt.brasilit.com.br/boas-praticas-brasilit"
+    }
+  ],
+  "title": "Troca de calhas em Curitiba: quando substituir em vez de reparar"
+},
+{
+  "cover": "/assets/blog/capa-telhado-galpoes-empresas.svg",
+  "description": "Em galpão e empresa, problema de telhado para a operação: infiltração sobre estoque, máquinas e atendimento. Veja o que a avaliação de cobertura comercial verifica e como planejar sem improviso.",
+  "faqs": [
+    {
+      "answer": "É o formato mais indicado, porque a área de captação é grande e a infiltração atinge estoque, máquinas e operação. Verificações planejadas encontram fixações, calhas e rufos comprometidos antes da chuva forte.",
+      "question": "Galpão precisa de manutenção programada de telhado?"
+    },
+    {
+      "answer": "Não necessariamente. Com o serviço dividido por trechos, áreas isoladas e proteção temporária contra chuva, a maior parte das operações continua. Esse plano deve constar por escrito na proposta.",
+      "question": "A reforma do telhado obriga a empresa a parar?"
+    },
+    {
+      "answer": "Vale onde há permanência de pessoas, pelo conforto térmico e pela redução do ruído da chuva. Em depósitos de baixa permanência, a telha simples bem instalada pode atender. A avaliação considera o uso real do espaço.",
+      "question": "Telha termoacústica vale a pena em galpão?"
+    },
+    {
+      "answer": "O serviço segue a NR-35, com acesso planejado e equipamentos de proteção. A empresa contratante deve confirmar isolamento das áreas e como funcionários e clientes serão mantidos fora da zona de trabalho.",
+      "question": "Quem responde pela segurança do trabalho no telhado?"
+    },
+    {
+      "answer": "O orçamento é feito após a avaliação, porque depende da área, do material, do acesso e do estado da estrutura e da cobertura atual. Valores, prazos e garantia são informados por escrito na proposta.",
+      "question": "Qual é o preço de um telhado para galpão em Curitiba?"
+    }
+  ],
+  "publishedDate": "2026-12-18",
+  "relatedGuides": [
+    {
+      "label": "Telhados em condomínios: guia para síndicos em Curitiba e região",
+      "slug": "telhados-para-condominios"
+    },
+    {
+      "label": "Checklist de avaliação e manutenção de telhado em Curitiba",
+      "slug": "checklist-avaliacao-e-manutencao-telhado"
+    },
+    {
+      "label": "Planejar a construção do telhado em Curitiba",
+      "slug": "planejar-construcao-telhado"
+    }
+  ],
+  "sections": [
+    {
+      "text": "Numa residência, uma goteira molha um cômodo. Num galpão ou numa empresa em Curitiba, a mesma goteira pode cair sobre estoque, máquinas, instalações elétricas e a área onde clientes são atendidos — e a conta inclui mercadoria perdida, equipamento parado e, nos casos mais sérios, risco para quem trabalha embaixo. Por isso, cobertura comercial pede leitura preventiva: verificar calhas, telhas e encontros em intervalos planejados custa muito menos do que correr atrás do prejuízo depois da primeira chuva forte da estação.",
+      "title": "Na empresa, telhado com problema não é só infiltração"
+    },
+    {
+      "text": "A avaliação de um galpão percorre os mesmos princípios da residencial, mas em outra escala: estado das telhas metálicas ou de fibrocimento em toda a extensão, fixações e parafusos com vedação envelhecida, calhas industriais e condutores dimensionados para uma área de captação muito maior, rufos nos encontros com platibandas e paredes vizinhas e sinais internos de infiltração antiga e recente. Cada ponto é registrado por trecho da cobertura, separando o que pede reparo imediato, o que pede troca programada e o que pode ser acompanhado na próxima verificação.",
+      "title": "O que a avaliação verifica numa cobertura comercial"
+    },
+    {
+      "text": "Em coberturas comerciais novas ou em reformas maiores, a escolha entre telha metálica simples e termoacústica muda o dia a dia de quem trabalha embaixo: a termoacústica reduz o ruído da chuva e o calor transmitido para o ambiente, o que faz diferença em galpões com equipe permanente, escritórios integrados e áreas de atendimento. Já em depósitos de baixa permanência, a telha simples bem instalada e ventilada pode atender. A decisão depende do uso do espaço, e não de uma regra única — por isso ela entra na avaliação junto com ventilação e iluminação natural da cobertura.",
+      "title": "Telha metálica simples ou termoacústica no galpão"
+    },
+    {
+      "text": "Reforma de cobertura comercial quase nunca pode parar a empresa por dias. O planejamento combina o serviço por trechos, com a área em obra isolada e protegida, janelas de trabalho combinadas com a rotina do local e proteção temporária contra chuva durante a execução. Esse combinado precisa estar na proposta por escrito: quais trechos serão feitos em cada etapa, como o interior será protegido e o que acontece se chover no meio do serviço. Empresa que recebe só um valor fechado, sem esse plano, está comprando o improviso junto.",
+      "title": "Planejar a obra sem parar a operação"
+    },
+    {
+      "text": "Serviço em cobertura de galpão é trabalho em altura e segue a NR-35: acesso planejado, equipamentos de proteção e equipe preparada. Para a empresa contratante, isso não é detalhe: vale perguntar como o acesso será feito, quais áreas serão isoladas e como funcionários e clientes serão mantidos fora da zona de trabalho. A conversa faz parte da avaliação e protege a operação, os funcionários e a própria empresa contratante em caso de qualquer incidente durante a obra.",
+      "title": "Segurança e responsabilidade em trabalho em altura"
+    },
+    {
+      "text": "A Acquatec Calhas e Telhados atende em Curitiba a partir do Bairro Fanny e realiza avaliação de telhados metálicos, calhas e coberturas para galpões, comércios e empresas. Para pedir, chame no WhatsApp (41) 99163-5740 informando o bairro, o tipo de cobertura, a área aproximada do galpão e os sinais já observados, como goteiras sobre estoque ou áreas de trabalho. O orçamento é feito após a avaliação, porque depende das medidas, do acesso e do estado da cobertura; valores, prazos e garantia são informados por escrito na proposta, com o plano de execução por trechos.",
+      "title": "Como pedir a avaliação da Acquatec para a sua empresa"
+    }
+  ],
+  "serviceIds": [
+    "metalicos",
+    "manutencao"
+  ],
+  "slug": "telhado-para-galpoes-e-empresas-curitiba",
+  "sources": [
+    {
+      "label": "Ministério do Trabalho e Emprego: NR-35, trabalho em altura",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadoras/normas-regulamentadoras-vigentes/norma-regulamentadora-no-35-nr-35"
+    },
+    {
+      "label": "Brasilit: boas práticas de instalação de telhas",
+      "url": "https://cloud.mkt.brasilit.com.br/boas-praticas-brasilit"
+    }
+  ],
+  "title": "Telhado para galpões e empresas em Curitiba: o que avaliar na cobertura comercial"
 }
 ];
