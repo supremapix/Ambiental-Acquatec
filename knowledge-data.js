@@ -2279,5 +2279,171 @@ export const BLOG_ARTICLES = [
     }
   ],
   "title": "Telhado para galpões e empresas em Curitiba: o que avaliar na cobertura comercial"
+},
+{
+  "cover": "/assets/blog/capa-calha-transbordando-casa.svg",
+  "description": "Calha transbordando em casa molha a fachada, encharca o beiral e pode infiltrar no forro. Veja as causas mais comuns do transbordo, o que dá para observar do chão e quando pedir a avaliação da Acquatec em Curitiba.",
+  "faqs": [
+    {
+      "answer": "Na maioria dos casos, não. As causas mais frequentes são acúmulo de folhas e sujeira, queda insuficiente em direção aos condutores e condutor entupido — problemas de limpeza e de instalação, não do perfil em si. A troca só entra quando há desgaste, empeno ou subdimensionamento confirmado na avaliação.",
+      "question": "Calha transbordando significa que preciso trocar a calha?"
+    },
+    {
+      "answer": "Do nível do solo, sim: observar por onde a água escapa durante a chuva, fotografar e anotar em qual lado acontece já ajuda muito. Subir no telhado sem preparo para trabalho em altura, que segue a NR-35, não é recomendado.",
+      "question": "Posso verificar a causa do transbordo sozinho?"
+    },
+    {
+      "answer": "Folhas, galhos, ninhos e até bola de criança aparecem com frequência. Em casas com árvores próximas ou telhado que recebe muita sujeira do vento, a limpeza precisa ser mais frequente; o intervalo certo depende do entorno da casa.",
+      "question": "Com que frequência a calha de casa acumula sujeira?"
+    },
+    {
+      "answer": "Pode. Se a calha foi dimensionada para uma área de telhado menor, ou se uma reforma ampliou a cobertura sem redimensionar a captação, ela transborda mesmo limpa e nova. A avaliação mede a área de contribuição antes de indicar a correção.",
+      "question": "Calha limpa pode continuar transbordando?"
+    },
+    {
+      "answer": "O orçamento é feito após a avaliação, porque depende se o caso é limpeza, correção de queda, desentupimento de condutor ou substituição de trecho. Valores, prazos e garantia são informados por escrito na proposta.",
+      "question": "Qual é o preço para resolver calha transbordando em Curitiba?"
+    }
+  ],
+  "publishedDate": "2026-12-21",
+  "relatedGuides": [
+    {
+      "label": "Calha transbordando: causas e avaliação em Curitiba",
+      "slug": "calha-transbordando-causas-e-avaliacao"
+    },
+    {
+      "label": "Checklist de avaliação e manutenção de telhado em Curitiba",
+      "slug": "checklist-avaliacao-e-manutencao-telhado"
+    },
+    {
+      "label": "Troca de telhado: reparo ou substituição em Curitiba",
+      "slug": "troca-de-telhado-reparo-ou-substituicao"
+    }
+  ],
+  "sections": [
+    {
+      "title": "O que o transbordo está fazendo com a sua casa",
+      "text": "Quando a calha transborda, a água que deveria descer pelo condutor cai em cascata pelo beiral. Com o tempo, isso mancha e descasca a pintura da fachada, encharca a parede e pode infiltrar para o forro e para dentro de casa. No solo, a água concentrada em um ponto só erosiona o jardim, levanta o piso próximo à parede e mantém a umidade colada na fundação aparente. Em Curitiba, com chuva frequente o ano inteiro, o transbordo não é um incômodo ocasional: é um dano contínuo, que acontece a cada temporal."
+    },
+    {
+      "title": "Causa 1: sujeira acumulada e condutor entupido",
+      "text": "É a causa mais comum em casas. Folhas, sementes, galhos finos e poeira do telhado se acumulam no fundo da calha e são carregados até a boca do condutor, onde formam uma rolha. A água sobe, passa por cima da borda e cai pelo beiral. O sinal típico é o transbordo concentrado perto do condutor, com a calha visivelmente cheia de detritos. A solução é a limpeza completa do sistema — calha e condutor — e não só retirar as folhas aparentes: a rolha costuma estar dentro do tubo de descida."
+    },
+    {
+      "title": "Causa 2: queda insuficiente ou invertida",
+      "text": "A calha precisa de uma inclinação leve e contínua em direção aos condutores. Quando os suportes cedem, o perfil empena ou a instalação original ficou sem queda, a água fica parada no meio do trecho e transborda pelo ponto mais baixo na primeira chuva forte. O sinal é a água parada na calha dias depois da chuva e o transbordo sempre no mesmo trecho, mesmo com a calha limpa. Nesse caso, limpar não resolve: é preciso corrigir suportes e queda, ou substituir o trecho comprometido."
+    },
+    {
+      "title": "Causa 3: calha subdimensionada para o telhado",
+      "text": "Cada calha tem uma capacidade ligada ao tamanho do perfil e ao número de condutores. Se o telhado é grande, se uma ampliação aumentou a área de captação ou se há um único condutor para um trecho muito longo, a calha enche mais rápido do que consegue escoar — e transborda mesmo limpa e bem instalada. O sinal é o transbordo em toda a extensão nos dias de chuva intensa, sem ponto único de vazamento. A correção passa por redimensionar o perfil ou acrescentar descidas, o que a avaliação define medindo a área real de contribuição."
+    },
+    {
+      "title": "O que observar do chão antes de pedir ajuda",
+      "text": "Sem subir no telhado, dá para adiantar o diagnóstico: observe durante a chuva por onde a água escapa — perto do condutor, no meio do trecho ou em toda a extensão; fotografe manchas na fachada e no beiral; verifique se há água parada visível na calha após dias secos; e olhe a saída do condutor no solo, que deve escoar livre. Essas observações, junto com o bairro e o tipo da casa, ajudam a avaliação a separar limpeza, correção de queda e redimensionamento antes mesmo da visita."
+    },
+    {
+      "title": "Como pedir a avaliação da Acquatec",
+      "text": "A Acquatec Calhas e Telhados atende em Curitiba a partir do Bairro Fanny e avalia calhas, condutores e telhados para identificar a causa do transbordo e indicar a correção certa. Para pedir, chame no WhatsApp (41) 99163-5740 informando o bairro, se a casa é térrea ou sobrado e onde o transbordo aparece. Se tiver fotos ou vídeo da chuva escapando, envie junto. O orçamento é feito após a avaliação, porque depende da causa encontrada, das medidas e do acesso; valores, prazos e garantia são informados por escrito na proposta."
+    }
+  ],
+  "serviceIds": [
+    "calhas",
+    "manutencao"
+  ],
+  "slug": "calha-transbordando-em-casa-curitiba-o-que-fazer",
+  "sources": [
+    {
+      "label": "Ministério do Trabalho e Emprego: NR-35, trabalho em altura",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadoras/normas-regulamentadoras-vigentes/norma-regulamentadora-no-35-nr-35"
+    },
+    {
+      "label": "Brasilit: boas práticas de instalação de telhas",
+      "url": "https://cloud.mkt.brasilit.com.br/boas-praticas-brasilit"
+    }
+  ],
+  "title": "Calha transbordando em casa em Curitiba: o que fazer e qual é a causa"
+},
+{
+  "cover": "/assets/blog/capa-chuvas-de-verao-telhado.svg",
+  "description": "O verão em Curitiba traz temporais fortes e vento que testam qualquer telhado. Veja o que verificar antes e depois das chuvas de verão: calhas, telhas, rufos e fixações, e quando pedir a avaliação da Acquatec.",
+  "faqs": [
+    {
+      "answer": "Calhas e condutores limpos, telhas inteiras e bem assentadas, rufos vedados nos encontros com paredes e fixações firmes. A verificação é visual e preventiva: encontra o ponto fraco antes do temporal, quando o reparo ainda é simples.",
+      "question": "O que verificar no telhado antes das chuvas de verão?"
+    },
+    {
+      "answer": "Observe do solo e de dentro de casa: telha deslocada ou quebrada, mancha nova no forro, calha transbordando e ruído diferente durante o vento. Fotografar ajuda a avaliação. Subir no telhado molhado ou sem preparo para trabalho em altura, que segue a NR-35, não é recomendado.",
+      "question": "Depois de um temporal forte, o que devo observar?"
+    },
+    {
+      "answer": "Depende do entorno e do estado da cobertura. Casas com árvores próximas acumulam folhas rápido e pedem verificações mais frequentes; coberturas antigas ou com reparos recentes também merecem atenção redobrada a cada estação chuvosa.",
+      "question": "A preparação do telhado precisa ser feita todo ano?"
+    },
+    {
+      "answer": "Pode ser o começo de um vazamento maior. Mancha que cresce a cada chuva indica caminho de água ativo — por telha trincada, rufo aberto ou fixação sem vedação. Quanto antes a origem é identificada, menor o dano ao forro e à estrutura aparente.",
+      "question": "Mancha pequena no forro depois da chuva é urgente?"
+    },
+    {
+      "answer": "O orçamento é feito após a avaliação, porque depende do que for encontrado: limpeza, troca de telhas, vedação de rufos ou reparo de trecho. Valores, prazos e garantia são informados por escrito na proposta.",
+      "question": "Qual é o preço da avaliação e do reparo do telhado em Curitiba?"
+    }
+  ],
+  "publishedDate": "2026-12-21",
+  "relatedGuides": [
+    {
+      "label": "Checklist de avaliação e manutenção de telhado em Curitiba",
+      "slug": "checklist-avaliacao-e-manutencao-telhado"
+    },
+    {
+      "label": "Planejar a construção do telhado em Curitiba",
+      "slug": "planejar-construcao-telhado"
+    },
+    {
+      "label": "Troca de telhado: reparo ou substituição em Curitiba",
+      "slug": "troca-de-telhado-reparo-ou-substituicao"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Por que o verão é a prova de fogo do telhado em Curitiba",
+      "text": "Entre dezembro e março, Curitiba recebe temporais curtos e intensos, com volume grande de água em poucos minutos e rajadas de vento que levantam poeira, folhas e, às vezes, telhas mal fixadas. É nessa estação que aparecem os problemas que passaram despercebidos no tempo seco: a calha que estava quase entupida transborda, a telha trincada vira goteira e o rufo com vedação vencida deixa a água entrar pelo encontro com a parede. Preparar o telhado antes — e verificar depois dos temporais — é o que separa um reparo simples de um dano no forro, na pintura e nos móveis."
+    },
+    {
+      "title": "Calhas e condutores: o primeiro ponto da verificação",
+      "text": "A calha cheia de folhas reduz a vazão justamente quando o temporal exige o máximo do sistema. Antes da estação chuvosa, o caminho da água precisa estar livre: calha limpa em toda a extensão, condutores desobstruídos e saídas no solo desimpedidas. Depois de temporais com vento, vale repetir a observação, porque uma única rajada pode jogar galhos e detritos novos sobre a cobertura. Transbordo recorrente, mesmo após a limpeza, indica queda insuficiente ou subdimensionamento — tema que detalhamos no artigo sobre calha transbordando em casa."
+    },
+    {
+      "title": "Telhas: trincas, deslocamentos e peças soltas",
+      "text": "O vento trabalha nas bordas da cobertura: telhas de cumeeira, peças de extremidade e telhas já trincadas são as primeiras a se mover. Uma telha deslocada alguns centímetros abre caminho direto para a água da chuva empurrada pelo vento, que entra onde a chuva vertical não entraria. Na verificação, procuram-se peças fora do alinhamento, trincas, pontos com reparo antigo ressecado e sinais de que o temporal anterior já moveu parte da cobertura. A reposição de peças e o realinhamento são serviços simples quando feitos antes da infiltração aparecer."
+    },
+    {
+      "title": "Rufos e encontros: onde a água de vento entra",
+      "text": "Chuva com vento atinge a fachada de lado e testa os encontros da cobertura com paredes, platibandas e chaminés. É nesses pontos que trabalham os rufos e as vedações: se o rufo está aberto, curto ou com a vedação vencida, a água entra por trás do acabamento e aparece como mancha no forro ou na parede interna, longe do ponto de entrada. Por isso, mancha nova depois de temporal pede investigação da origem, e não só pintura por cima — o caminho da água precisa ser fechado no ponto certo."
+    },
+    {
+      "title": "Depois do temporal: o roteiro de observação",
+      "text": "Passada a chuva forte, um roteiro simples ajuda: percorra os cômodos procurando manchas novas ou que cresceram no forro e nas paredes altas; observe o beiral e a fachada em busca de marcas de transbordo; olhe o telhado do solo, de vários ângulos, procurando telha deslocada ou peça no chão; e verifique se a saída dos condutores escoou livre. Anote e fotografe o que encontrar, mesmo que pareça pequeno: é esse registro que permite à avaliação comparar o estado antes e depois e priorizar o reparo certo."
+    },
+    {
+      "title": "Como pedir a avaliação da Acquatec",
+      "text": "A Acquatec Calhas e Telhados atende em Curitiba a partir do Bairro Fanny e realiza avaliação e manutenção de telhados, calhas e rufos, incluindo verificações preventivas para a estação chuvosa. Para pedir, chame no WhatsApp (41) 99163-5740 informando o bairro, o tipo de cobertura e o que foi observado — transbordo, mancha nova ou telha deslocada. Fotos ajudam a adiantar o diagnóstico. O orçamento é feito após a avaliação, porque depende do estado real da cobertura e do acesso; valores, prazos e garantia são informados por escrito na proposta."
+    }
+  ],
+  "serviceIds": [
+    "manutencao",
+    "reformas"
+  ],
+  "slug": "telhado-nas-chuvas-de-verao-curitiba-preparacao",
+  "sources": [
+    {
+      "label": "Ministério do Trabalho e Emprego: NR-35, trabalho em altura",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadoras/normas-regulamentadoras-vigentes/norma-regulamentadora-no-35-nr-35"
+    },
+    {
+      "label": "Brasilit: boas práticas de instalação de telhas",
+      "url": "https://cloud.mkt.brasilit.com.br/boas-praticas-brasilit"
+    }
+  ],
+  "title": "Telhado nas chuvas de verão em Curitiba: preparação e verificação"
 }
 ];
