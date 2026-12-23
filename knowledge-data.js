@@ -2445,5 +2445,171 @@ export const BLOG_ARTICLES = [
     }
   ],
   "title": "Telhado nas chuvas de verão em Curitiba: preparação e verificação"
+},
+{
+  "cover": "/assets/blog/capa-cobertura-comercios.svg",
+  "description": "Loja de rua em Curitiba precisa de cobertura que proteja a fachada, a entrada e quem passa na calçada. Veja o que avaliar em toldos e coberturas fixas, marquises, calhas e rufos, e como pedir a avaliação da Acquatec.",
+  "faqs": [
+    {
+      "question": "Cobertura de comércio de rua é a mesma coisa que telhado metálico?",
+      "answer": "Pode ser. Muitas coberturas comerciais usam telha metálica simples ou termoacústica sobre estrutura própria, mas o projeto muda conforme o vão, a fachada e o uso: proteger a entrada, cobrir uma área externa ou fechar um corredor lateral pedem soluções diferentes, definidas na avaliação."
+    },
+    {
+      "question": "A cobertura protege a fachada e a vitrine do sol e da chuva?",
+      "answer": "Sim, essa é uma das funções principais: a cobertura projeta sombra sobre a vitrine e desvia a água da chuva da porta e da calçada em frente à loja. O dimensionamento considera a largura da projeção e a queda da água para não jogar o escoamento sobre a passagem dos clientes."
+    },
+    {
+      "question": "Preciso trocar a calha junto com a cobertura nova?",
+      "answer": "Nem sempre, mas os dois sistemas precisam conversar: a água que a cobertura recebe tem de sair por calhas e condutores dimensionados para ela. Se a calha existente é antiga ou pequena para a nova área de captação, a avaliação indica a correção junto, para a cobertura nova não nascer transbordando."
+    },
+    {
+      "question": "Dá para fazer a obra sem fechar a loja?",
+      "answer": "O planejamento da execução é combinado caso a caso, conforme o acesso, o horário de funcionamento e a etapa da obra. Etapas, prazos e condições são informados por escrito na proposta, antes do início, para o comerciante organizar o atendimento."
+    },
+    {
+      "question": "Qual é o preço de uma cobertura para comércio em Curitiba?",
+      "answer": "O orçamento é feito após a avaliação, porque depende das medidas, do tipo de telha, da estrutura de apoio e da integração com calhas e rufos. Valores, prazos e garantia são informados por escrito na proposta."
+    }
+  ],
+  "publishedDate": "2026-12-23",
+  "relatedGuides": [
+    {
+      "label": "Construção de telhado: como planejar a instalação em Curitiba",
+      "slug": "planejar-construcao-telhado"
+    },
+    {
+      "label": "Vai fazer uma cobertura: o caminho da água em Curitiba",
+      "slug": "vai-fazer-uma-cobertura-caminho-da-agua"
+    },
+    {
+      "label": "Troca de telhado: reparo ou substituição em Curitiba",
+      "slug": "troca-de-telhado-reparo-ou-substituicao"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Por que a cobertura é parte do negócio na loja de rua",
+      "text": "Em Curitiba, a loja de rua vive da passagem: é o cliente a pé, na calçada, que decide entrar. Uma cobertura bem resolvida protege essa passagem da chuva, projeta sombra sobre a vitrine — que desbota e esquenta com o sol direto — e sinaliza a entrada do comércio. Quando falta cobertura ou ela está deteriorada, o efeito é o contrário: água pingando sobre quem chega, fachada manchada pelo escoamento e a sensação de descuido justamente no ponto de contato com o cliente. Por isso, cobertura comercial não é só obra: é parte da apresentação da loja."
+    },
+    {
+      "title": "O que a cobertura precisa resolver: água, sol e vão",
+      "text": "Três frentes definem o projeto. A água: toda a chuva que cai sobre a cobertura precisa de caminho — inclinação, calha e condutor — para não escorrer pela fachada nem cair em cortina na frente da porta. O sol: a projeção certa sombreia a vitrine nas horas críticas sem escurecer o interior da loja. E o vão: a distância entre os apoios define a estrutura e o tipo de telha; vãos maiores pedem solução metálica e estrutura dimensionada, e não improviso sobre a alvenaria existente. A avaliação mede as três frentes no local antes de indicar o sistema."
+    },
+    {
+      "title": "Telha metálica simples ou termoacústica no comércio",
+      "text": "A telha metálica simples fecha e protege com leveza, e costuma atender bem marquises, coberturas de entrada e áreas de passagem. A termoacústica acrescenta isolamento que reduz o calor sob a cobertura e o ruído da chuva — diferença que importa quando há atendimento, mesas ou trabalho logo abaixo dela. A escolha depende do uso do espaço coberto: proteger a porta é uma coisa; cobrir a área onde o cliente espera ou onde a equipe trabalha é outra. Os dois sistemas fazem parte dos serviços de telhados metálicos da Acquatec e são comparados na avaliação."
+    },
+    {
+      "title": "Calhas e rufos: onde a cobertura comercial costuma falhar",
+      "text": "Os problemas mais comuns não estão no meio da cobertura, e sim nas bordas e nos encontros. Calha pequena para a nova área de captação transborda sobre a calçada; rufo mal resolvido no encontro com a parede do prédio deixa a água entrar por trás da fachada; e condutor que desce no meio da passagem vira obstáculo e ponto de dano. Por isso a cobertura nova deve ser pensada junto com a drenagem e os acabamentos: calha dimensionada, condutor posicionado fora do fluxo de clientes e rufos sob medida nos encontros com paredes e platibandas."
+    },
+    {
+      "title": "Estrutura e segurança: o que não aparece na foto",
+      "text": "Cobertura comercial fica sobre a passagem do público, então estrutura e fixação não admitem atalho. Apoios, terças e fixações precisam corresponder ao vão e ao peso do sistema, e a instalação é trabalho em altura, que segue a NR-35. Na prática, isso significa desconfiar de propostas que não mencionam estrutura nem acesso, e pedir que a proposta descreva o sistema completo: apoio, telha, calhas, rufos e acabamentos. É esse conjunto — e não só a telha — que define se a cobertura vai durar ou virar manutenção recorrente."
+    },
+    {
+      "title": "Como pedir a avaliação da Acquatec",
+      "text": "A Acquatec Calhas e Telhados atende em Curitiba a partir do Bairro Fanny e avalia coberturas para comércios de rua, incluindo telhados metálicos, calhas e rufos. Para pedir, chame no WhatsApp (41) 99163-5740 informando o bairro, o tipo de comércio e o que a cobertura precisa resolver — proteger a entrada, cobrir área externa ou substituir uma cobertura deteriorada. Fotos da fachada e da cobertura atual ajudam a adiantar o diagnóstico. O orçamento é feito após a avaliação, porque depende das medidas, do vão e do sistema indicado; valores, prazos e garantia são informados por escrito na proposta."
+    }
+  ],
+  "serviceIds": [
+    "metalicos",
+    "calhas"
+  ],
+  "slug": "cobertura-para-comercios-de-rua-curitiba",
+  "sources": [
+    {
+      "label": "Ministério do Trabalho e Emprego: NR-35, trabalho em altura",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadoras/normas-regulamentadoras-vigentes/norma-regulamentadora-no-35-nr-35"
+    },
+    {
+      "label": "Brasilit: boas práticas de instalação de telhas",
+      "url": "https://cloud.mkt.brasilit.com.br/boas-praticas-brasilit"
+    }
+  ],
+  "title": "Cobertura para comércios de rua em Curitiba: proteção para a loja, os clientes e a fachada"
+},
+{
+  "cover": "/assets/blog/capa-telhado-casa-nova.svg",
+  "description": "Casa nova em Curitiba pede decisões de telhado antes da cobertura fechar: tipo de telha, inclinação, calhas, rufos, manta térmica e iluminação natural. Veja o que definir em cada etapa e como pedir a avaliação da Acquatec.",
+  "faqs": [
+    {
+      "question": "Quando devo definir o telhado durante a construção da casa?",
+      "answer": "Antes da estrutura da cobertura começar, porque o tipo de telha define peso, inclinação e espaçamento do madeiramento ou da estrutura metálica. Decidir depois obriga adaptação e pode limitar as opções de telha e de conforto térmico."
+    },
+    {
+      "question": "A inclinação do telhado muda conforme a telha?",
+      "answer": "Sim. Cada família de telha tem inclinação mínima de trabalho, e inclinação menor que a indicada faz a água voltar por baixo das peças em chuva com vento. A avaliação confere a inclinação do projeto com a telha escolhida antes da instalação."
+    },
+    {
+      "question": "Vale a pena prever manta térmica e iluminação natural já na obra?",
+      "answer": "Vale, porque os dois itens entram durante a montagem da cobertura: instalar a manta depois de a casa pronta é mais trabalhoso, e telhas translúcidas pedem posição definida no pano do telhado. Prever na obra custa uma decisão; corrigir depois custa uma reforma."
+    },
+    {
+      "question": "As calhas entram no projeto ou só no acabamento?",
+      "answer": "No projeto. Calhas e condutores dependem da área de captação de cada pano do telhado e da posição das descidas, que conversa com paredes, calçadas e caixas de passagem. Deixar para o fim costuma gerar condutor em lugar ruim e calha subdimensionada."
+    },
+    {
+      "question": "Qual é o preço do telhado de uma casa nova em Curitiba?",
+      "answer": "O orçamento é feito após a avaliação do projeto e das medidas, porque depende do tipo de telha, da estrutura, das calhas e dos itens de conforto escolhidos. Valores, prazos e garantia são informados por escrito na proposta."
+    }
+  ],
+  "publishedDate": "2026-12-23",
+  "relatedGuides": [
+    {
+      "label": "Construção de telhado: como planejar a instalação em Curitiba",
+      "slug": "planejar-construcao-telhado"
+    },
+    {
+      "label": "Qual telha usar em Curitiba",
+      "slug": "qual-telha-usar-curitiba"
+    },
+    {
+      "label": "Iluminação natural pelo telhado: claridade com conforto",
+      "slug": "iluminacao-natural-telhado-conforto"
+    }
+  ],
+  "sections": [
+    {
+      "title": "O telhado entra no projeto, não no improviso do fim da obra",
+      "text": "Na casa nova, o telhado costuma ser decidido sob pressão, quando a obra já está na etapa da cobertura. É aí que nascem os problemas que acompanham a casa por décadas: telha escolhida sem conferir a inclinação, calha dimensionada no chute e nenhum item de conforto previsto. O caminho contrário é simples: as decisões da cobertura acompanham o projeto — tipo de telha, inclinação, estrutura, drenagem e conforto — porque cada uma trava a seguinte. Este artigo organiza o que definir, e em que ordem, para o telhado da casa nova em Curitiba nascer certo."
+    },
+    {
+      "title": "Primeiro, a telha: ela define peso, inclinação e estrutura",
+      "text": "A telha é a decisão-mãe da cobertura. O material define o peso que a estrutura carrega, a inclinação mínima de trabalho e o espaçamento dos apoios. Telhas cerâmicas e de concreto pedem estrutura mais robusta; telhas metálicas aliviam o peso e vencem vãos maiores; fibrocimento tem seu próprio padrão de apoio e fixação. Trocar a telha depois que a estrutura está pronta pode ser impossível sem refazer o madeiramento. Por isso, a escolha considera uso da casa, orçamento da etapa e manutenção futura — e fica registrada antes de a estrutura subir."
+    },
+    {
+      "title": "Inclinação e caminho da água: o desenho da chuva",
+      "text": "Curitiba é cidade de chuva frequente, e o telhado precisa desenhar para onde cada litro vai. A inclinação correta faz a água correr sobre as telhas sem voltar por baixo das peças; os panos definem os pontos de coleta; e a posição das cumeeiras e dos rincões decide onde a água se concentra. Erro nessa etapa não aparece no dia da entrega: aparece no primeiro temporal com vento, como infiltração que ninguém associa ao desenho da cobertura. Conferir inclinação e caminho da água no projeto é a revisão mais barata que existe."
+    },
+    {
+      "title": "Calhas e condutores dimensionados pela área real",
+      "text": "Com os panos definidos, dá para dimensionar a drenagem de verdade: cada trecho de calha recebe a água de uma área conhecida de telhado, e o número e a posição dos condutores saem dessa conta — não do costume. É também nessa hora que se decide por onde as descidas passam, longe das portas e das áreas de permanência, e onde a água é entregue no solo ou na rede. Casa nova com calha subdimensionada transborda igual à antiga; a diferença é que, no projeto, corrigir custa uma linha no desenho."
+    },
+    {
+      "title": "Conforto previsto: manta térmica e luz natural",
+      "text": "Dois itens só entram bem se forem previstos: a manta térmica, instalada durante a montagem da cobertura, que atua sobre o calor que atravessa o telhado; e a iluminação natural por telhas translúcidas, cuja posição no pano define quais ambientes recebem luz sem abrir mão da vedação. Somam-se a eles os rufos e acabamentos nos encontros com paredes e platibandas, feitos sob medida para a geometria real da casa. Prever conforto na obra é decisão de projeto; instalar depois vira reforma sobre a casa pronta, com mais custo e mais transtorno."
+    },
+    {
+      "title": "Como pedir a avaliação da Acquatec",
+      "text": "A Acquatec Calhas e Telhados atende em Curitiba a partir do Bairro Fanny e avalia coberturas de casas novas e em construção, incluindo telhados, calhas, rufos e manta térmica. Para pedir, chame no WhatsApp (41) 99163-5740 informando o bairro, a etapa da obra e o que já foi definido — telha escolhida, projeto ou apenas a intenção. Fotos da obra e a planta da cobertura, quando houver, ajudam a adiantar a avaliação. O orçamento é feito após a avaliação, porque depende das medidas e das escolhas do projeto; valores, prazos e garantia são informados por escrito na proposta."
+    }
+  ],
+  "serviceIds": [
+    "calhas",
+    "rufos"
+  ],
+  "slug": "telhado-de-casa-nova-curitiba-o-que-definir",
+  "sources": [
+    {
+      "label": "Ministério do Trabalho e Emprego: NR-35, trabalho em altura",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadoras/normas-regulamentadoras-vigentes/norma-regulamentadora-no-35-nr-35"
+    },
+    {
+      "label": "Brasilit: boas práticas de instalação de telhas",
+      "url": "https://cloud.mkt.brasilit.com.br/boas-praticas-brasilit"
+    }
+  ],
+  "title": "Telhado de casa nova em Curitiba: o que definir antes da cobertura"
 }
 ];
