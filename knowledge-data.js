@@ -2611,5 +2611,171 @@ export const BLOG_ARTICLES = [
     }
   ],
   "title": "Telhado de casa nova em Curitiba: o que definir antes da cobertura"
+},
+{
+  "cover": "/assets/blog/capa-calhas-sobrados.svg",
+  "description": "Sobrado em Curitiba concentra mais água de telhado nos condutores e esconde os primeiros sinais de problema. Veja como as calhas de casas de dois pavimentos devem ser pensadas, o que observar do chão e quando pedir a avaliação da Acquatec.",
+  "faqs": [
+    {
+      "answer": "O perfil pode ser o mesmo, mas o dimensionamento muda: o sobrado concentra área maior de telhado por condutor e tem descidas mais longas. Calha subdimensionada ou com poucas saídas transborda em chuva forte mesmo estando limpa e nova.",
+      "question": "Calha de sobrado é diferente da calha de casa térrea?"
+    },
+    {
+      "answer": "Os sinais típicos são água brotando na base do tubo durante a chuva, barulho de água represada no condutor, mancha na parede do térreo alinhada com a descida e transbordo da calha mesmo após a limpeza. A confirmação é feita na avaliação, testando o condutor de cima a baixo.",
+      "question": "Como saber se o condutor do meu sobrado está entupido?"
+    },
+    {
+      "answer": "Não é recomendado. Trabalho em altura segue a NR-35 e exige preparo e equipamento adequados; no sobrado, a calha fica acima de 6 metros na maioria dos casos. A observação do chão, com fotos durante a chuva, já ajuda muito a avaliação profissional.",
+      "question": "Posso limpar a calha do segundo pavimento com escada comum?"
+    },
+    {
+      "answer": "Pode. A água que escapa no beiral alto percorre a fachada, entra por fissuras e por encontros mal vedados e aparece como umidade no forro ou na parede do pavimento inferior, longe do ponto onde escapou.",
+      "question": "Transbordo no sobrado pode infiltrar no andar de baixo?"
+    },
+    {
+      "answer": "O orçamento é feito após a avaliação, porque depende se o caso é limpeza, desentupimento de condutor, correção de queda, saída adicional ou troca de trecho. Valores, prazos e garantia são informados por escrito na proposta da Acquatec, sem compromisso.",
+      "question": "Qual é o preço para corrigir as calhas de um sobrado em Curitiba?"
+    }
+  ],
+  "publishedDate": "2026-12-25",
+  "relatedGuides": [
+    {
+      "label": "Calha transbordando: causas e avaliação em Curitiba",
+      "slug": "calha-transbordando-causas-e-avaliacao"
+    },
+    {
+      "label": "Checklist de avaliação e manutenção de telhado em Curitiba",
+      "slug": "checklist-avaliacao-e-manutencao-telhado"
+    },
+    {
+      "label": "Telhados para condomínios em Curitiba",
+      "slug": "telhados-para-condominios"
+    }
+  ],
+  "sections": [
+    {
+      "text": "Num sobrado, a área de telhado que despeja água em cada condutor costuma ser maior e a queda até o solo é mais longa. Isso significa mais volume passando pela calha na mesma chuva e mais pressão nos condutores verticais. Quando a calha foi dimensionada como se fosse uma casa térrea, o resultado aparece nas chuvas fortes de Curitiba: transbordo no beiral do segundo pavimento, água escorrendo pela fachada e umidade subindo pelo rodapé interno. O dimensionamento considera a área de contribuição de cada pano do telhado, a inclinação e o número de saídas — não é uma medida padrão que serve para qualquer casa.",
+      "title": "Por que o sobrado exige mais das calhas"
+    },
+    {
+      "text": "Em casas de dois pavimentos, o condutor desce por dois andares e qualquer entupimento no meio do caminho segura a água de todo o pano de telhado acima. Folhas, ninhos e sujeira de obra entram pela calha e param nas curvas do condutor. Os sinais aparecem longe da origem: mancha na parede do térreo, bolha na pintura perto do teto do andar de baixo e água brotando na base do tubo em dia de chuva. Por isso a avaliação de sobrado verifica o condutor de cima a baixo, e não só a calha que aparece na foto.",
+      "title": "Condutores: o gargalo escondido do segundo pavimento"
+    },
+    {
+      "text": "A observação segura é feita do solo, durante ou logo depois da chuva. Repare por onde a água escapa: se cai em cascata pelo beiral, o problema está na calha ou na queda dela; se escorre pela parede a partir de um ponto alto, pode ser rufo ou condutor furado; se brota na base, o condutor está obstruído. Fotografar e anotar em qual lado da casa acontece ajuda a equipe a chegar já sabendo onde olhar. Subir no telhado de um sobrado sem preparo para trabalho em altura, que segue a NR-35, não é recomendado para o morador.",
+      "title": "O que dá para observar do chão, sem subir no telhado"
+    },
+    {
+      "text": "Quando a calha do segundo pavimento transborda, a água percorre toda a altura da fachada antes de chegar ao chão. Pintura descascada em faixa vertical, limo na parede que fica na sombra e infiltração no forro do andar superior são consequências comuns em sobrados de Curitiba, onde a chuva com vento molha a parede por horas. Em casas geminadas, a água que escapa de um lado ainda pode atingir a parede do vizinho, virando um problema de convivência além do problema de obra.",
+      "title": "Fachada alta sofre primeiro com o transbordo"
+    },
+    {
+      "text": "A sujeira que cai no telhado do sobrado é a mesma da casa térrea, mas o acesso é mais difícil e o acúmulo demora mais para ser percebido, porque ninguém vê a calha do alto no dia a dia. Casas com árvores próximas, telhado que recebe folhas do vizinho ou rua movimentada em frente acumulam mais e pedem verificações mais frequentes. A manutenção programada registra o estado de calhas, condutores e rufos a cada visita, o que permite corrigir a queda ou trocar um trecho antes que o transbordo vire infiltração.",
+      "title": "Limpeza e manutenção têm outro ritmo em dois pavimentos"
+    },
+    {
+      "text": "Vale pedir avaliação quando o sobrado apresenta transbordo em chuva forte, manchas novas na fachada, condutor fazendo barulho de água presa ou pintura do térreo estufando sem explicação. Na visita, a equipe mede a área de contribuição, confere o dimensionamento e a queda das calhas, testa os condutores e verifica rufos e encontros do telhado. O orçamento é feito após a avaliação, porque a solução pode ser limpeza, correção de queda, condutor adicional ou substituição de trecho. Valores, prazos e garantia são informados por escrito na proposta, sem compromisso.",
+      "title": "Quando pedir a avaliação da Acquatec"
+    }
+  ],
+  "serviceIds": [
+    "calhas",
+    "manutencao"
+  ],
+  "slug": "calhas-para-sobrados-curitiba-dois-pavimentos",
+  "sources": [
+    {
+      "label": "Ministério do Trabalho e Emprego: NR-35, trabalho em altura",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadoras/normas-regulamentadoras-vigentes/norma-regulamentadora-no-35-nr-35"
+    },
+    {
+      "label": "Brasilit: boas práticas de instalação de telhas",
+      "url": "https://cloud.mkt.brasilit.com.br/boas-praticas-brasilit"
+    }
+  ],
+  "title": "Calhas para sobrados em Curitiba: o que muda em casas de dois pavimentos"
+},
+{
+  "cover": "/assets/blog/capa-vedacao-telhado.svg",
+  "description": "A maioria das infiltrações entra pelos encontros do telhado: rufos, cumeeira, calhas e passagens de tubulação. Veja onde a vedação falha primeiro, os sinais dentro de casa e como a Acquatec avalia e refaz a vedação em Curitiba.",
+  "faqs": [
+    {
+      "answer": "Não. Telha quebrada ou deslocada, calha transbordando e condensação também causam goteira e umidade. A vedação é a causa mais frequente porque os encontros concentram o movimento do telhado, mas a avaliação confirma a origem antes de indicar o reparo.",
+      "question": "Toda goteira é problema de vedação do telhado?"
+    },
+    {
+      "answer": "Em geral, só adia. Selante aplicado sobre sujeira ou sobre vedação ressecada não adere e se solta em poucos meses. O reparo correto remove o material falhado, limpa o encontro e refaz a vedação com o sistema adequado àquele ponto do telhado.",
+      "question": "Passar silicone por cima resolve a infiltração?"
+    },
+    {
+      "answer": "Não há um intervalo único: depende do material usado, da exposição ao sol e do movimento da estrutura. Na prática, a vedação entra no checklist de toda manutenção de telhado, e qualquer sinal de umidade novo pede verificação daquele encontro específico.",
+      "question": "De quanto em quanto tempo a vedação do telhado deve ser revista?"
+    },
+    {
+      "answer": "Aparece, e é comum. A água que entra por um rufo ou pela cumeeira corre por dentro da estrutura e do forro até encontrar uma saída, que pode estar a metros do ponto de entrada. Por isso a busca da origem segue o caminho da água, e não só o ponto da goteira.",
+      "question": "A infiltração aparece longe de onde a água entra?"
+    },
+    {
+      "answer": "O orçamento é feito após a avaliação, porque depende de quantos encontros falharam e se o reparo é pontual ou de todo o perímetro. Valores, prazos e garantia são informados por escrito na proposta da Acquatec, sem compromisso.",
+      "question": "Qual é o preço para refazer a vedação do telhado em Curitiba?"
+    }
+  ],
+  "publishedDate": "2026-12-25",
+  "relatedGuides": [
+    {
+      "label": "Condensação ou infiltração no telhado em Curitiba",
+      "slug": "condensacao-ou-infiltracao-no-telhado"
+    },
+    {
+      "label": "Checklist de avaliação e manutenção de telhado em Curitiba",
+      "slug": "checklist-avaliacao-e-manutencao-telhado"
+    },
+    {
+      "label": "Troca de telhado: reparo ou substituição em Curitiba",
+      "slug": "troca-de-telhado-reparo-ou-substituicao"
+    }
+  ],
+  "sections": [
+    {
+      "text": "Quando aparece uma goteira, o primeiro suspeito costuma ser uma telha quebrada — e às vezes é. Mas a maioria das infiltrações entra pelos encontros do telhado: onde a cobertura encontra a parede, onde dois panos se juntam, onde a calha encosta no beiral e onde chaminés, tubos e antenas atravessam as telhas. Nesses pontos, quem segura a água não é a telha, e sim a vedação: rufos, contra-rufos, fitas e selantes. É essa vedação que envelhece primeiro, porque trabalha com o movimento do telhado no calor e no frio de Curitiba.",
+      "title": "A água raramente entra pelo meio da telha"
+    },
+    {
+      "text": "O rufo é a peça metálica que faz a transição entre o telhado e a parede, a platibanda ou a chaminé. Quando ele está curto, solto, furado pela corrosão ou com a vedação da borda ressecada, a chuva com vento empurra a água para dentro do encontro e ela desce pela parede até aparecer no forro ou no rodapé do andar de baixo. Rufo bem executado tem comprimento suficiente sobre a telha, dobra correta e vedação renovada nos pontos de fixação — detalhe que não aparece na foto do telhado pronto, mas decide se ele vaza.",
+      "title": "Rufos: a peça que protege os encontros com a parede"
+    },
+    {
+      "text": "Silicones, mastiques e fitas de vedação ressecam com o sol, descolam com a dilatação das peças e racham com o tempo. Em Curitiba, a variação de temperatura entre o dia e a noite acelera esse ciclo. O sinal clássico é a infiltração que volta sempre no mesmo ponto, meses depois de um reparo rápido: o produto aplicado sobre a sujeira ou sobre a vedação antiga não adere e se solta na primeira temporada de chuvas. Refazer a vedação significa remover o material falhado, limpar o encontro e aplicar o sistema adequado àquele ponto, e não apenas cobrir o vazamento com mais produto.",
+      "title": "Selantes e fitas têm vida útil — e ela acaba"
+    },
+    {
+      "text": "No alto do telhado, a cumeeira e os espigões fecham o encontro entre os panos. Peças deslocadas pelo vento, argamassa trincada ou vedação ausente deixam a chuva entrar justamente no ponto mais alto, e a água corre por dentro até pingar longe dali, o que confunde quem procura a origem. Nas águas-furtadas, o vale entre dois panos concentra o fluxo de água dos dois lados: folha e sujeira acumuladas ali represam a chuva e forçam a entrada pelos encontros. Por isso a avaliação percorre o telhado inteiro, seguindo o caminho da água de cima para baixo.",
+      "title": "Cumeeira, espigão e águas-furtadas: os encontros do alto"
+    },
+    {
+      "text": "Mancha que cresce no forro depois de chuva com vento, goteira que só aparece em temporal, cheiro de umidade no quarto sob o encontro com a parede do vizinho e pintura estufando no alto da parede são pistas de vedação falhando. Já a umidade que aparece em dia seco, sem chuva, pode ser condensação ou tubulação — outra origem, outro reparo. Anotar quando o sinal aparece (com chuva, com vento, em qual direção) ajuda a avaliação a separar infiltração de vedação de outros problemas do telhado.",
+      "title": "Sinais dentro de casa que apontam para a vedação"
+    },
+    {
+      "text": "Na avaliação, a equipe sobe com preparo para trabalho em altura conforme a NR-35, percorre os encontros do telhado, testa rufos e contra-rufos, confere cumeeira, espigões, vales e passagens, e registra onde a vedação falhou. O reparo pode ser pontual, num único encontro, ou envolver a renovação da vedação de todo o perímetro, quando o material chegou ao fim da vida útil em vários pontos ao mesmo tempo. O orçamento é feito após a avaliação e os valores, prazos e garantia são informados por escrito na proposta, sem compromisso.",
+      "title": "Como a Acquatec avalia e refaz a vedação"
+    }
+  ],
+  "serviceIds": [
+    "rufos",
+    "manutencao"
+  ],
+  "slug": "vedacao-do-telhado-curitiba-onde-infiltra",
+  "sources": [
+    {
+      "label": "Ministério do Trabalho e Emprego: NR-35, trabalho em altura",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadoras/normas-regulamentadoras-vigentes/norma-regulamentadora-no-35-nr-35"
+    },
+    {
+      "label": "Brasilit: boas práticas de instalação de telhas",
+      "url": "https://cloud.mkt.brasilit.com.br/boas-praticas-brasilit"
+    }
+  ],
+  "title": "Vedação do telhado em Curitiba: onde a água entra e como a vedação é refeita"
 }
 ];
